@@ -45,7 +45,7 @@ I feel like we need some structure. (list is not finished)
 | iHeartRadio | iheartradio.js |  |  |  |
 | Imusic.am | imusic.am.js |  |  |  |
 | Indie Shuffle | indieshuffle.js |  |  |  |
-| Jamendo | jamendo.js |  |  |  |
+| Jamendo | jamendo.js |  | Yes |  |
 | Jango | jango.js | not declared (jango.js, jango-dom-inject.js) |  |  |
 | Jazzandrain / Relaxingbeats / Epicmusictime / Holidaychristmasmusic | jazzandrain.js |  |  |  |
 | Jazzradio | jazzradio.js |  |  |  |
@@ -59,12 +59,12 @@ I feel like we need some structure. (list is not finished)
 | myradio.ua | myradio.ua.js |  |  |  |
 | VK | newvk.js | vk.js, vk-dom-inject.js |  |  |
 | Nightwave Plaza | nightwaveplaza.js |  |  |  |
-| Noise FM | noisefm.js |  |  |  |
+| Noise FM | noisefm.js |  | Yes |  |
 | Noisetrade | noisetrade.js |  |  |  |
 | Noon Pacific | noonpacific.js |  |  |  |
 | novoeradio.by | novoeradio.js |  |  |  |
 | oplayer | jplayer-oplayer.js |  |  |  |
-| Pandora | pandora.js |  |  |  |
+| Pandora | pandora.js |  | Yes |  |
 | Player.fm | player.fm.js |  |  |  |
 | Pleer.Com (Prostopleer) | pleer.js | not declared (pleer.js) |  |  |
 | PLEX | plex.js or #781 |  |  |  |
@@ -88,7 +88,7 @@ I feel like we need some structure. (list is not finished)
 | Songza | songza.js |  |  |  |
 | SoundCloud | soundcloud.js |  |  |  |
 | Spotify | spotify.js |  |  |  |
-| Spotify | spotify-play.js |  |  |  |
+| Spotify | spotify-play.js |  | Yes |  |
 | Stereodose | stereodose.js |  |  |  |
 | Subphonic (owncloud plugin) | subphonic.js |  |  |  |
 | Superplayer.fm | superplayer.fm.js |  |  |  |
@@ -101,7 +101,7 @@ I feel like we need some structure. (list is not finished)
 | wavo.me | wavome.js |  |  |  |
 | WDVX | wdvx.js |  |  |  |
 | Whyd | whyd.js |  |  |  |
-| Wonder.fm | wonder.fm.js |  |  |  |
+| Wonder.fm | wonder.fm.js |  | Yes |  |
 | Wrzuta.pl | wrzuta.pl.js |  |  |  |
 | WWOZ | wwoz.js |  |  |  |
 | Xiami.com | xiami.js |  |  |  |
@@ -109,10 +109,10 @@ I feel like we need some structure. (list is not finished)
 | Youradio | youradiocz.js |  |  |  |
 | YouTube | youtube.js |  |  |  |
 | Youtube Jukebox | yt-jukebox.js |  |  |  |
-| Youtubify | youtubify.js |  |  |  |
+| Youtubify | youtubify.js |  | Yes |  |
 | Zen Audio Player | zen-audio-player.js |  |  |  |
 | Zvooq | zvooq.js or #781 |  |  |  |
-| РњРѕСЃРєРІР° Р¤Рњ / РџРёС‚РµСЂ Р¤Рњ | moskva-piter-fm.js |  |  |  |
+| Москва ФМ / Питер ФМ | moskva-piter-fm.js |  |  |  |
 | 22 Tracks | #781 | 22tracks.js |  |  |
 | Thesixtyone | #781 | 61.js |  |  |
 | Baidu Music | #781 | baidu.js |  |  |
