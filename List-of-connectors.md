@@ -112,7 +112,7 @@ I feel like we need some structure. (list is not finished)
 | Youtubify | youtubify.js |  | Yes |  |
 | Zen Audio Player | zen-audio-player.js |  |  |  |
 | Zvooq | zvooq.js or #781 |  |  |  |
-| Москва ФМ / Питер ФМ | moskva-piter-fm.js |  |  |  |
+| РњРѕСЃРєРІР° Р¤Рњ / РџРёС‚РµСЂ Р¤Рњ | moskva-piter-fm.js |  |  |  |
 | 22 Tracks | #781 | 22tracks.js |  |  |
 | Thesixtyone | #781 | 61.js |  |  |
 | Baidu Music | #781 | baidu.js |  |  |
@@ -133,7 +133,7 @@ I feel like we need some structure. (list is not finished)
 | Nova Planet | #781 | novaplanet.js |  |  |
 | NRK Radio | #781 | nrkradio.js |  |  |
 | Odnoklassniki | #781 | odnoklassniki.js |  |  |
-| pakartot | #781 | pakartot.js |  |  |
+| pakartot | #781 or #1008 | pakartot.js |  |  |
 | Pitchfork | #781 | pitchfork.js |  |  |
 | Pitchfork Advance |  | pitchfork-advance.js |  |  |
 | RadioPlayer | #781 | radioplayer.js |  |  |
@@ -150,3 +150,9 @@ I feel like we need some structure. (list is not finished)
 | Weborama | #781 | weborama.js |  |  |
 | Yandex.Music | #781 | yandex.js |  |  |
 | Z-Music |  | zmusic.js |  |  |
+| LondonBurning | #976 |  |  |  |
+| Vevo | #987 |  |  |  |
+| saavn | #999 |  |  |  |
+| TrtTurku | #1003 |  |  |  |
+| GrooveMP3 | #1006 |  |  |  |
+| Apidog | #1001 |  |  |  |
