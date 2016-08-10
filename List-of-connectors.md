@@ -112,7 +112,7 @@ I feel like we need some structure. (list is not finished)
 | Youtubify | youtubify.js |  | Yes |  |
 | Zen Audio Player | zen-audio-player.js |  |  |  |
 | Zvooq | zvooq.js or #781 |  |  |  |
-| РњРѕСЃРєРІР° Р¤Рњ / РџРёС‚РµСЂ Р¤Рњ | moskva-piter-fm.js |  |  |  |
+| Москва ФМ / Питер ФМ | moskva-piter-fm.js |  |  |  |
 | 22 Tracks | #781 | 22tracks.js |  |  |
 | Thesixtyone | #781 | 61.js |  |  |
 | Baidu Music | #781 | baidu.js |  |  |
