@@ -57,7 +57,7 @@ I feel like we need some structure. (list is not finished)
 | Musicload | musicload.js |  |  |  |
 | Mymusiccloud | mymusiccloud.js |  |  |  |
 | myradio.ua | myradio.ua.js |  |  |  |
-| VK | newvk.js | vk.js, vk-dom-inject.js |  |  |
+| VK | newvk.js | vk.js, vk-dom-inject.js | Yes | new.vk.com (newvk.js) and vk.com have separate designs |
 | Nightwave Plaza | nightwaveplaza.js |  |  |  |
 | Noise FM | noisefm.js |  | Yes |  |
 | Noisetrade | noisetrade.js |  |  |  |
@@ -154,5 +154,5 @@ I feel like we need some structure. (list is not finished)
 | Vevo | #987 |  |  |  |
 | saavn | #999 |  |  |  |
 | TrtTurku | #1003 |  |  |  |
-| GrooveMP3 | #1006 |  |  |  |
-| Apidog | #1001 |  |  |  |
+| GrooveMP3 | #1006 |  | Yes |  |
+| Apidog | #1001 |  | Yes |  |
