@@ -9,3 +9,7 @@ The extension does not track visits of any particular pages. It also does not ac
 # How the data is being used
 
 The data collected by Google Analytics is used to track usage of the extension in time and across various browsers and their versions. The data can be used for strategic decisions regarding the extension's development and marketing.
+
+# Can I disable tracking
+
+In the options there is a checkbox labeled "Disable Google Analytics" to opt out of tracking. 
