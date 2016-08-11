@@ -23,12 +23,11 @@ I feel like we need some structure. (list is not finished)
 | Dance radio | danceradiocz.js |  |  |  |
 | Dash Radio | dashradio.js |  |  |  |
 | Dream FM | dreamfm.js |  |  |  |
-| dubtrack.fm | dubtrack.js |  |  |  |
+| dubtrack.fm | dubtrack.js |  | Yes |  |
 | Earbits | earbits.js |  |  |  |
 | EDM.com | edm.js |  |  |  |
 | Ego FM | ego-fm.js |  |  |  |
 | Europa 2 | evropa2cz.js |  |  |  |
-| Evropa 2 | evropa2cz.js |  |  |  |
 | FarFromMoscow | farfrommoscow.js |  |  |  |
 | FluxFM Berlin | flux-fm.js |  |  |  |
 | Free Music Archive | freemusicarchive.js |  |  |  |
@@ -63,7 +62,7 @@ I feel like we need some structure. (list is not finished)
 | Noisetrade | noisetrade.js |  |  |  |
 | Noon Pacific | noonpacific.js |  |  |  |
 | novoeradio.by | novoeradio.js |  |  |  |
-| oplayer | jplayer-oplayer.js |  |  |  |
+| oplayer | jplayer-oplayer.js |  | Yes |  |
 | Pandora | pandora.js |  | Yes |  |
 | Player.fm | player.fm.js |  |  |  |
 | Pleer.Com (Prostopleer) | pleer.js | not declared (pleer.js) |  |  |
@@ -107,7 +106,7 @@ I feel like we need some structure. (list is not finished)
 | Xiami.com | xiami.js |  |  |  |
 | Yandex radio | yandexradio.js |  |  |  |
 | Youradio | youradiocz.js |  |  |  |
-| YouTube | youtube.js |  |  |  |
+| YouTube | youtube.js |  | Yes |  |
 | Youtube Jukebox | yt-jukebox.js |  |  |  |
 | Youtubify | youtubify.js |  | Yes |  |
 | Zen Audio Player | zen-audio-player.js |  |  |  |
@@ -138,7 +137,7 @@ I feel like we need some structure. (list is not finished)
 | Pitchfork Advance |  | pitchfork-advance.js |  |  |
 | RadioPlayer | #781 | radioplayer.js |  |  |
 | Radio+ Belgium | #781 | radioplusbe.js |  |  |
-| Rdio |  | rdio.js |  |  |
+| Rdio |  | rdio.js | No | Closed |
 | Reddit Playlister | #781 | redditplayer.js |  |  |
 | ReverbNation | #781 | reverbnation.js |  |  |
 | Soundozer | #781 | soundozer.js |  |  |
@@ -148,8 +147,8 @@ I feel like we need some structure. (list is not finished)
 | TuneIn | #977 | tunein.js |  |  |
 | Virgin Radio Turkiye | #781 | virginradiotr.js |  |  |
 | Weborama | #781 | weborama.js |  |  |
-| Yandex.Music | #781 | yandex.js |  |  |
-| Z-Music |  | zmusic.js |  |  |
+| Yandex.Music | #781 | yandex.js | Yes |  |
+| Z-Music |  | zmusic.js | No |  |
 | LondonBurning | #976 |  |  |  |
 | Vevo | #987 |  |  |  |
 | saavn | #999 |  |  |  |
