@@ -56,8 +56,7 @@ I feel like we need some structure. (list is not finished)
 | Musicload | musicload.js |  |  |  |
 | Mymusiccloud | mymusiccloud.js |  |  |  |
 | myradio.ua | myradio.ua.js |  |  |  |
-| VK | newvk.js | vk.js, vk-dom-inject.js | Yes | new.vk.com (newvk.js) and vk.com have separate designs |
-| Nightwave Plaza | nightwaveplaza.js |  |  |  |
+| Nightwave Plaza | nightwaveplaza.js |  | Yes |  |
 | Noise FM | noisefm.js |  | Yes |  |
 | Noisetrade | noisetrade.js |  |  |  |
 | Noon Pacific | noonpacific.js |  |  |  |
@@ -65,7 +64,7 @@ I feel like we need some structure. (list is not finished)
 | oplayer | jplayer-oplayer.js |  | Yes |  |
 | Pandora | pandora.js |  | Yes |  |
 | Player.fm | player.fm.js |  |  |  |
-| Pleer.Com (Prostopleer) | pleer.js | not declared (pleer.js) |  |  |
+| Prostopleer | pleer.js | not declared (pleer.js) |  |  |
 | PLEX | plex.js or #781 |  |  |  |
 | plug.dj | plugdj.js or #781 | not declared (plugdj.js, plugdj-dom-inject.js) |  |  |
 | post-player | jplayer-postplayer.js |  |  |  |
@@ -76,7 +75,7 @@ I feel like we need some structure. (list is not finished)
 | RAW.FM | rawfm.js |  |  |  |
 | Reddit Music Player | redditmusicplayer.js |  |  |  |
 | RMFON | rmfon.js |  |  |  |
-| RГЎdio Bonton | danceradiocz.js |  |  |  |
+| Rádio Bonton | danceradiocz.js |  |  |  |
 | Shuffler.fm | shuffler.fm.js |  |  |  |
 | Slacker (main page) | slacker2.js | slacker.js |  |  |
 | SlashFavorites | slashfavorites.js |  |  |  |
@@ -97,20 +96,21 @@ I feel like we need some structure. (list is not finished)
 | TIDAL | tidal.js |  |  |  |
 | Tradiio | tradiio.js |  |  |  |
 | trntbl.me | trntblme.js |  |  |  |
+| VK | newvk.js | vk.js, vk-dom-inject.js | Yes | new.vk.com (newvk.js) and vk.com have separate designs |
 | wavo.me | wavome.js |  |  |  |
 | WDVX | wdvx.js |  |  |  |
 | Whyd | whyd.js |  |  |  |
 | Wonder.fm | wonder.fm.js |  | Yes |  |
-| Wrzuta.pl | wrzuta.pl.js |  |  |  |
+| Wrzuta.pl | wrzuta.pl.js |  | No |  |
 | WWOZ | wwoz.js |  |  |  |
 | Xiami.com | xiami.js |  |  |  |
-| Yandex radio | yandexradio.js |  |  |  |
-| Youradio | youradiocz.js |  |  |  |
+| Yandex radio | yandexradio.js |  | No |  |
+| Youradio | youradiocz.js |  | Yes |  |
 | YouTube | youtube.js |  | Yes |  |
 | Youtube Jukebox | yt-jukebox.js |  |  |  |
 | Youtubify | youtubify.js |  | Yes |  |
-| Zen Audio Player | zen-audio-player.js |  |  |  |
-| Zvooq | zvooq.js or #781 |  |  |  |
+| Zen Audio Player | zen-audio-player.js |  | No |  |
+| Zvooq | zvooq.js or #781 |  | Yes |  |
 | Москва ФМ / Питер ФМ | moskva-piter-fm.js |  |  |  |
 | 22 Tracks | #781 | 22tracks.js |  |  |
 | Thesixtyone | #781 | 61.js |  |  |
@@ -137,18 +137,16 @@ I feel like we need some structure. (list is not finished)
 | Pitchfork Advance |  | pitchfork-advance.js |  |  |
 | RadioPlayer | #781 | radioplayer.js |  |  |
 | Radio+ Belgium | #781 | radioplusbe.js |  |  |
-| Rdio |  | rdio.js | No | Closed |
 | Reddit Playlister | #781 | redditplayer.js |  |  |
 | ReverbNation | #781 | reverbnation.js |  |  |
 | Soundozer | #781 | soundozer.js |  |  |
 | Sullen-Ural | #781 | sullen-ural.js |  |  |
-| TTNET MГјzik | #781 | ttnet.js |  |  |
+| TTNET Müzik | #781 | ttnet.js |  |  |
 | Tuba.FM | #781 | tubafm.js |  |  |
 | TuneIn | #977 | tunein.js |  |  |
 | Virgin Radio Turkiye | #781 | virginradiotr.js |  |  |
 | Weborama | #781 | weborama.js |  |  |
 | Yandex.Music | #781 | yandex.js | Yes |  |
-| Z-Music |  | zmusic.js | No |  |
 | LondonBurning | #976 |  |  |  |
 | Vevo | #987 |  |  |  |
 | saavn | #999 |  |  |  |
