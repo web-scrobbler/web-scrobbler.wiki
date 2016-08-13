@@ -10,7 +10,7 @@ I feel like we need some structure. (list is not finished)
 | Amazon Echo | alexa.js |  |  |  |
 | ambientsleepingpill | ambientsleepingpill.js or #781 |  |  |  |
 | Ampya | ampya.js |  |  |  |
-| AOL Radio | aolradio.js or #781 | not declared (aolradio.js) |  |  |
+| AOL Radio | aolradio.js or #781 | not declared (aolradio.js) | Yes |  |
 | Archive.org | archive.js |  |  |  |
 | audiosplitter.fm | audiosplitter.js |  |  |  |
 | Bandcamp | bandcamp.js |  |  |  |
@@ -32,20 +32,20 @@ I feel like we need some structure. (list is not finished)
 | FluxFM Berlin | flux-fm.js |  |  |  |
 | Free Music Archive | freemusicarchive.js |  |  |  |
 | Frekvence 1 | frekvence1cz.js |  |  |  |
-| Gaana.com | gaana.js or #781 | not declared (gaana.js) |  |  |
+| Gaana.com | gaana.js or #781 | not declared (gaana.js) | Yes |  |
 | GetWorkDoneMusic | getworkdonemusic.js |  |  |  |
 | Ghostly Discovery | ghostly.js |  |  |  |
 | GoEar.Com | goear.com.js |  |  |  |
 | Google Play Music | googlemusic.js |  |  |  |
 | GPMusic | gpmusic.js |  |  |  |
 | Groove Music | groovemusic.js or #781 |  |  |  |
-| HillyDilly | hillydilly.js | not declared (hillydilly.js) |  |  |
+| HillyDilly | hillydilly.js | not declared (hillydilly.js) | No |  |
 | Hype Machine | hypem.js |  |  |  |
 | iHeartRadio | iheartradio.js |  |  |  |
 | Imusic.am | imusic.am.js |  |  |  |
 | Indie Shuffle | indieshuffle.js |  |  |  |
 | Jamendo | jamendo.js |  | Yes |  |
-| Jango | jango.js | not declared (jango.js, jango-dom-inject.js) |  |  |
+| Jango | jango.js | not declared (jango.js, jango-dom-inject.js) | Yes |  |
 | Jazzandrain / Relaxingbeats / Epicmusictime / Holidaychristmasmusic | jazzandrain.js |  |  |  |
 | Jazzradio | jazzradio.js |  |  |  |
 | Jolicloud | jolicloud.js |  |  |  |
@@ -64,9 +64,9 @@ I feel like we need some structure. (list is not finished)
 | oplayer | jplayer-oplayer.js |  | Yes |  |
 | Pandora | pandora.js |  | Yes |  |
 | Player.fm | player.fm.js |  |  |  |
-| Prostopleer | pleer.js | not declared (pleer.js) |  |  |
+| Prostopleer | pleer.js | not declared (pleer.js) | Yes |  |
 | PLEX | plex.js or #781 |  |  |  |
-| plug.dj | plugdj.js or #781 | not declared (plugdj.js, plugdj-dom-inject.js) |  |  |
+| plug.dj | plugdj.js or #781 | not declared (plugdj.js, plugdj-dom-inject.js) | Yes |  |
 | post-player | jplayer-postplayer.js |  |  |  |
 | Radio Paradise | radioparadise.js |  |  |  |
 | Radio.com | radio.com.js |  |  |  |
