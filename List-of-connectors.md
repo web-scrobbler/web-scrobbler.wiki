@@ -4,7 +4,7 @@ I feel like we need some structure. (list is not finished)
 |---------------------------------------------------------------------|--------------------------------|------------------------------------------------|--------|-------|
 | 163 Music | 163music.js |  |  |  |
 | 8tracks | 8tracks.js |  |  |  |
-| AccuJazz | accujazz.js |  |  |  |
+| AccuJazz | accujazz.js |  | Yes |  |
 | AccuRadio | accuradio.js |  |  |  |
 | Amazon | amazon.js |  |  |  |
 | Amazon Echo | alexa.js |  |  |  |
@@ -39,7 +39,7 @@ I feel like we need some structure. (list is not finished)
 | Google Play Music | googlemusic.js |  |  |  |
 | GPMusic | gpmusic.js |  |  |  |
 | Groove Music | groovemusic.js or #781 |  |  |  |
-| HillyDilly | hillydilly.js | not declared (hillydilly.js) | No |  |
+| HillyDilly | hillydilly.js | not declared (hillydilly.js) | Yes |  |
 | Hype Machine | hypem.js |  |  |  |
 | iHeartRadio | iheartradio.js |  |  |  |
 | Imusic.am | imusic.am.js |  |  |  |
@@ -104,12 +104,12 @@ I feel like we need some structure. (list is not finished)
 | Wrzuta.pl | wrzuta.pl.js |  | No |  |
 | WWOZ | wwoz.js |  |  |  |
 | Xiami.com | xiami.js |  |  |  |
-| Yandex radio | yandexradio.js |  | No |  |
+| Yandex radio | yandexradio.js |  | Yes|  |
 | Youradio | youradiocz.js |  | Yes |  |
 | YouTube | youtube.js |  | Yes |  |
 | Youtube Jukebox | yt-jukebox.js |  |  |  |
 | Youtubify | youtubify.js |  | Yes |  |
-| Zen Audio Player | zen-audio-player.js |  | No |  |
+| Zen Audio Player | zen-audio-player.js |  | Yes|  |
 | Zvooq | zvooq.js or #781 |  | Yes |  |
 | Москва ФМ / Питер ФМ | moskva-piter-fm.js |  |  |  |
 | 22 Tracks | #781 | 22tracks.js |  |  |
