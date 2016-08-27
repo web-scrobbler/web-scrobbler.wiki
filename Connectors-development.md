@@ -2,13 +2,13 @@ The extension features two different 'connector' formats. These are the componen
 
 ## V2
 
-This is the recommended format which simplifies the whole process to as little as a couple of lines (see `/connectors/v2/radionomy.js`). However is extensible enough to allow for more advanced behaviour. 
+This is the recommended format which simplifies the whole process to as little as a couple of lines (see `/connectors/v2/radionomy.js`). However is extensible enough to allow for more advanced behavior. 
 
 The code is fairly self documented within the base controller which can be found at `/core/content/connector.js`.
 
 ## V1 (legacy)
 
-We are in the process of deprecating the v1 scrobbling but this information has been left in for completeness. The legacy communication between the core and connector is like this:
+We are deprecating the v1 scrobbling but this information has been left in for completeness. The legacy communication between the core and connector is like this:
 
 1. Connector analyzes the page that has loaded and extracts the song information (e.g. from title element, API,...).
 2. Connector validates the song information via the core request `validate`
