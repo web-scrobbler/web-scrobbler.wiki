@@ -8,7 +8,7 @@ The code is fairly self documented within the base controller which can be found
 
 ## V1 (legacy)
 
-We are deprecating the v1 scrobbling but this information has been left in for completeness. The legacy communication between the core and connector is like this:
+We deprecated the v1 format but this information has been left in for completeness. The legacy communication between the core and connector is like this:
 
 1. Connector analyzes the page that has loaded and extracts the song information (e.g. from title element, API,...).
 2. Connector validates the song information via the core request `validate`
