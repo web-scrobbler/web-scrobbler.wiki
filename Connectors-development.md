@@ -36,7 +36,7 @@ Connector.getArtist = function() {
     return $('.artist-track').attr('data').split('-')[0];
 };
 Connector.getTrack = function() {
-    return $('.artist-track')..attr('data').split('-')[1];
+    return $('.artist-track').attr('data').split('-')[1];
 };
 ```
 
