@@ -40,6 +40,10 @@ Connector.getTrack = function() {
 };
 ```
 
+### Examples of good connectors
+* [`connectors/v2/daytrotter.js`][4] — an example of how to configure selectors for multiple players.
+* [`connectors/v2/vk.js`][5] + [`connectors/v2/vk-dom-inject.js`][6] — use a custom script to get the song metadata, which could be useful in some cases.
+
 ## V1 (legacy)
 We deprecated the v1 format but this information has been left in for completeness. The legacy communication between the core and connector is like this:
 
@@ -58,3 +62,6 @@ If you don't understand firstly have a look at the existing V2 connectors ([`/co
 [1]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/v2/radionomy.js
 [2]: https://github.com/david-sabata/web-scrobbler/blob/master/core/content/connector.js
 [3]: https://github.com/david-sabata/web-scrobbler/tree/master/connectors/v2
+[4]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/v2/daytrotter.js
+[5]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/v2/vk.js
+[6]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/v2/vk-dom-inject.js
