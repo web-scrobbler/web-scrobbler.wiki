@@ -5,7 +5,7 @@ This is the recommended format which simplifies the whole process to as little a
 
 The code is fairly self documented within the base controller which can be found at [`/core/content/connector.js`][2].
 
-### Advanced tips
+### Tips
 * Don't trim result in getter functions. It's done in the core.
 * Don't use `|| null` check in getter functions. It's already done in the core.
 
@@ -22,7 +22,7 @@ Connector.getArtist = function() {
 };
 ```
 
-* Use 'getArtistTrack' function if artist and track info are placed into the single element.
+* Use '`getArtistTrack`' function if artist and track info are placed into the single element.
 
 ```js
 // Valid code
