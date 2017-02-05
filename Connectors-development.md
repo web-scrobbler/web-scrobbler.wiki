@@ -3,20 +3,20 @@ The extension features two different 'connector' formats. These are the componen
 ## V2
 This is the recommended format which simplifies the whole process to as little as a couple of lines (see [`/connectors/v2/radionomy.js`][1]). However is extensible enough to allow for more advanced behavior.
 
-The code is fairly self documented within the base controller which can be found at [`/core/content/connector.js`][2].
+The code is fairly self documented within the base connector which can be found at [`/core/content/connector.js`][2].
 
 ### Tips
 * Don't trim result in getter functions. It's done in the core.
 * Don't use `|| null` check in getter functions. It's already done in the core.
 
 ```js
-// Valid code
+// Good
 Connector.getArtist = function() {
     return $('.artist').attr('data');
 };
 
 
-// Invalid code
+// Bad
 Connector.getArtist = function() {
     return $('.artist').attr('data') || null;
 };
@@ -25,13 +25,13 @@ Connector.getArtist = function() {
 * Use '`getArtistTrack`' function if artist and track info are placed into the single element.
 
 ```js
-// Valid code
+// Good
 Connector.getArtistTrack = function() {
     return $('.artist-track').attr('data');
 };
 
 
-// Invalid code:
+// Bad
 Connector.getArtist = function() {
     return $('.artist-track').attr('data').split('-')[0];
 };
