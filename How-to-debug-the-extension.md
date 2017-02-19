@@ -16,3 +16,12 @@ From this row on, up to the next "connector matched..." everything is related to
 For example if you are experiencing problems with YouTube, look for a row where YouTube connector matches the url and copy that and ongoing rows to the place you are reporting the problem.
 
 There can also be some red colored rows indicating serious errors. Usually they are just errors 400 (bad request), which means Last.fm did not validate the track title. Other red rows are most likely very important. Make sure you copy & post them too.
+
+Sometimes there's something wrong with the code that communicates with the web service directly. To understard the problem we also need logs of web page. You can collect them by using the following HOWTO:
+
+1. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> when you're on the web page.
+2. Select "Console" tab.
+
+Copy all these logs and post them too.
+
+**Note**: please do not paste logs in GitHub comment body directly; use pastebin service instead (e.g. [this one](https://pastebin.com)).
