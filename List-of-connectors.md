@@ -28,6 +28,7 @@ I feel like we need some structure. (list is not finished)
 | EDM.com | edm.js |  |  |  |
 | Ego FM | ego-fm.js |  |  |  |
 | Europa 2 | evropa2cz.js |  |  |  |
+| Fair Price Music | fairpricemusic.js |  | Yes |  |
 | FarFromMoscow | farfrommoscow.js |  |  |  |
 | FluxFM Berlin | flux-fm.js |  |  |  |
 | Free Music Archive | freemusicarchive.js |  |  |  |
