@@ -40,6 +40,26 @@ Connector.getTrack = function() {
 };
 ```
 
+### Metadata filters
+
+The metadata filter is an object that changes song metadata using filter function. Some filter functions are already in `filter` module; you can create your own filter functions, though. Also, there are several filter objects available out-of-the-box, e.g. the one which removes unnecessary garbage from Youtube video titles. You can use these objects, as well as filter functions, in your own connectors.
+
+You can use custom filter by defining `Connector.filter` property:
+```js
+/* global Connector, MetadataFilter */
+
+// A filter that converts song info to upper case
+Connector.filter = new MetadataFilter({all: (text) => {
+    return text.toUpperCase();
+}});
+```
+
+You can find documentation of this module in the `filter.js` file.
+
+### Utility functions
+
+The `util` module contains some useful functions which make the connectors development easier. Check the `util.js` file for documentation.
+
 ### Examples of good connectors
 * [`connectors/v2/daytrotter.js`][4] — an example of how to configure selectors for multiple players.
 * [`connectors/v2/vk.js`][5] + [`connectors/v2/vk-dom-inject.js`][6] — use a custom script to get the song metadata, which could be useful in some cases.
