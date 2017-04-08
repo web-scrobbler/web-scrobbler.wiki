@@ -1,7 +1,7 @@
 The extension features two different 'connector' formats. These are the components that are constructed for a particular website to talk to the core, that analyses the webpage (for example a YouTube video) and extracts the relevant meta data. You don't need knowledge of how Chrome extensions work, but it could help if you want to dive deeper in to the core.
 
 ## V2
-This is the recommended format which simplifies the whole process to as little as a couple of lines (see [`/connectors/v2/radionomy.js`][1]). However is extensible enough to allow for more advanced behavior.
+This is the recommended format which simplifies the whole process to as little as a couple of lines (see [`/connectors/radionomy.js`][1]). However is extensible enough to allow for more advanced behavior.
 
 The code is fairly self documented within the base connector which can be found at [`/core/content/connector.js`][2].
 
@@ -61,8 +61,8 @@ You can find documentation of this module in the `filter.js` file.
 The `util` module contains some useful functions which make the connectors development easier. Check the `util.js` file for documentation.
 
 ### Examples of good connectors
-* [`connectors/v2/daytrotter.js`][4] — an example of how to configure selectors for multiple players.
-* [`connectors/v2/vk.js`][5] + [`connectors/v2/vk-dom-inject.js`][6] — use a custom script to get the song metadata, which could be useful in some cases.
+* [`connectors/daytrotter.js`][4] — an example of how to configure selectors for multiple players.
+* [`connectors/vk.js`][5] + [`connectors/vk-dom-inject.js`][6] — use a custom script to get the song metadata, which could be useful in some cases.
 
 ## V1 (legacy)
 We deprecated the v1 format but this information has been left in for completeness. The legacy communication between the core and connector is like this:
@@ -77,11 +77,11 @@ To sum it up - connector only notifies about a song which has started playing. *
 Also you must notify the core when the song stops playing unexpectedly - e.g. when the page (tab, window) is closed. This tells the core not to scrobble the song after the timer runs up. You can do this easily by adding a page `unload` handler.
 
 ### Footnote
-If you don't understand firstly have a look at the existing V2 connectors ([`/connectors/v2/`][3]). Alternatively feel free to create a ticket and ask for help, or a PR with your current progress and there will be people willing to help you out!
+If you don't understand firstly have a look at the existing V2 connectors ([`/connectors/`][3]). Alternatively feel free to create a ticket and ask for help, or a PR with your current progress and there will be people willing to help you out!
 
-[1]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/v2/radionomy.js
+[1]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/radionomy.js
 [2]: https://github.com/david-sabata/web-scrobbler/blob/master/core/content/connector.js
-[3]: https://github.com/david-sabata/web-scrobbler/tree/master/connectors/v2
-[4]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/v2/daytrotter.js
-[5]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/v2/vk.js
-[6]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/v2/vk-dom-inject.js
+[3]: https://github.com/david-sabata/web-scrobbler/tree/master/connectors/
+[4]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/daytrotter.js
+[5]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/vk.js
+[6]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/vk-dom-inject.js
