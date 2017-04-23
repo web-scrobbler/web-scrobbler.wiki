@@ -76,7 +76,17 @@ To sum it up - connector only notifies about a song which has started playing. *
 
 Also you must notify the core when the song stops playing unexpectedly - e.g. when the page (tab, window) is closed. This tells the core not to scrobble the song after the timer runs up. You can do this easily by adding a page `unload` handler.
 
-### Footnote
+## How to name connector file
+
+1. The connector filename should match the second-level (or lower-level) domain of the service, e.g. for `youtube.com` correct name is `youtube.js`. Don't include top-level domain (TLD) in the filename except in the case specified below.
+2. If two different connectors covers different services with the same domains, but different TLDs, the connector filename should contain both domain and TLD joined by dot symbol, e.g. `example.com.js` and `example.org.js`.
+3. If the service uses hostname which contains lower-level domains, they should be joined by hyphen symbol in reversed order, e.g. `yandex-radio.js` for `radio.yandex.ru`, `spotify-open.js` for `open.spotify.com`.
+4. If the TDL is a part of the service name (e.g. Listen.moe), include it in the connector filename (`listen.moe.js`).
+5. If the company uses the same players (player libraries/engines) for different services (e.g. Wonder, Radiotunes), use the domain of primary service (company name, player library/engine name) for the connector name.
+
+Feel free to name the connector in another way, if current rules dont't fit or reduce readability.
+
+## Footnote
 If you don't understand firstly have a look at the existing V2 connectors ([`/connectors/`][3]). Alternatively feel free to create a ticket and ask for help, or a PR with your current progress and there will be people willing to help you out!
 
 [1]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/radionomy.js
