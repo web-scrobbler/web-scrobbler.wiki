@@ -19,7 +19,11 @@ Connector.playButtonSelector = '.jp-play';
 _see [`/connectors/radionomy.js`][1]_
 
 
-However the base connector extensible enough to allow for more advanced behavior (see [`/core/content/connector.js`][2]).  
+However the [base connector][2] extensible enough to allow for more advanced behavior such as:
+
+* Overwriting the default artist/track separators.
+* Adding observers to watch for when the player is loaded into the DOM.
+* Custom triggers for state changes.
 
 ### Tips
 
