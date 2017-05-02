@@ -2,7 +2,24 @@ Connectors are the components that are developed for a particular website to tal
 
 You don't need knowledge of how Chrome extensions work, but it could help if you want to dive deeper in to the core and implement new functionality and change behavior.
 
-These can be implemented in as little as a couple of lines (see [`/connectors/radionomy.js`][1]). However the base connector extensible enough to allow for more advanced behavior (see [`/core/content/connector.js`][2]).  
+These can be implemented in as little as a couple of lines:
+
+```js
+'use strict';
+
+/* global Connector */
+
+Connector.playerSelector = '#player';
+
+Connector.artistTrackSelector = '#player div.rad-tracks > ul > li';
+
+Connector.playButtonSelector = '.jp-play';
+```
+
+_see [`/connectors/radionomy.js`][1]_
+
+
+However the base connector extensible enough to allow for more advanced behavior (see [`/core/content/connector.js`][2]).  
 
 ### Tips
 
