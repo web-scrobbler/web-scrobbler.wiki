@@ -1,4 +1,4 @@
-Connectors are the components that are developed for a particular website to talk to the core, that analyses the webpage (for example a YouTube video) and extracts the relevant meta data to scrobble.
+Connectors are the components that are developed for a particular website to talk to the core. They setup the selectors and logic that analyses the webpage (for example a YouTube video) and extracts the relevant meta data to scrobble.
 
 You don't need knowledge of how Chrome extensions work, but it could help if you want to dive deeper in to the core and implement new functionality and change behavior.
 
