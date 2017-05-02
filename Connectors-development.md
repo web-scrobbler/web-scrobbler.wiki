@@ -1,11 +1,11 @@
-The extension features two different 'connector' formats. These are the components that are constructed for a particular website to talk to the core, that analyses the webpage (for example a YouTube video) and extracts the relevant meta data. You don't need knowledge of how Chrome extensions work, but it could help if you want to dive deeper in to the core.
+Connectors are the components that are developed for a particular website to talk to the core, that analyses the webpage (for example a YouTube video) and extracts the relevant meta data to scrobble.
 
-## V2
-This is the recommended format which simplifies the whole process to as little as a couple of lines (see [`/connectors/radionomy.js`][1]). However is extensible enough to allow for more advanced behavior.
+You don't need knowledge of how Chrome extensions work, but it could help if you want to dive deeper in to the core and implement new functionality and change behavior.
 
-The code is fairly self documented within the base connector which can be found at [`/core/content/connector.js`][2].
+These can be implemented in as little as a couple of lines (see [`/connectors/radionomy.js`][1]). However the base connector extensible enough to allow for more advanced behavior (see [`/core/content/connector.js`][2]).  
 
 ### Tips
+
 * Don't trim result in getter functions. It's done in the core.
 * Don't use `|| null` check in getter functions. It's already done in the core.
 
@@ -61,16 +61,9 @@ You can find documentation of this module in the `filter.js` file.
 The `util` module contains some useful functions which make the connectors development easier. Check the `util.js` file for documentation.
 
 ### Examples of good connectors
+
 * [`connectors/daytrotter.js`][4] — an example of how to configure selectors for multiple players.
 * [`connectors/vk.js`][5] + [`connectors/vk-dom-inject.js`][6] — use a custom script to get the song metadata, which could be useful in some cases.
-
-## V1 (legacy)
-We deprecated the v1 format but this information has been left in for completeness. The legacy communication between the core and connector is like this:
-
-1. Connector analyzes the page that has loaded and extracts the song information (e.g. from title element, API,...).
-2. Connector validates the song information via the core request `validate`
-3. When the song starts playing, connector sends `nowPlaying` request with the song information to the core. If the validaton failed, don't send `artist` and `track` fields - leave them undefined. If the validation succeeded, you can fill them.
-4. That's all :-) Everything else is done in the core.
 
 To sum it up - connector only notifies about a song which has started playing. **And it has to notify even when the Artist-Track information is obviously wrong!** This enables the core to set up timer to scrobble and to give user possibility to fix the song information by themselves.
 
