@@ -43,21 +43,25 @@ Connector.getArtist = function() {
 };
 ```
 
-* Use '`getArtistTrack`' function if artist and track info are placed into the single element.
+* Use `Connector.getArtistTrack` function if artist and track info are placed into the single element.
 
 ```js
 // Good
+Connector.artistTrack = '.artist-track';
+// or
 Connector.getArtistTrack = function() {
-    return $('.artist-track').attr('data');
+    // This approach is used when artistTrack string can't be obtained via `jQuery.text` function
+    let artistTrack = $('.artist-track').attr('data');
+    return Util.splitArtistTrack(artistTrack);
 };
 
 
 // Bad
 Connector.getArtist = function() {
-    return $('.artist-track').attr('data').split('-')[0];
+    return $('.artist-track').text().split('-')[0];
 };
 Connector.getTrack = function() {
-    return $('.artist-track').attr('data').split('-')[1];
+    return $('.artist-track').text().split('-')[1];
 };
 ```
 
