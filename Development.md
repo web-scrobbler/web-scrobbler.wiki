@@ -1,0 +1,44 @@
+## Setup
+
+Firstly, clone the project repository:
+```
+> git clone https://github.com/david-sabata/web-scrobbler.git
+> cd web-scrobbler
+```
+
+Then, install dev dependencies. All dependencies can be installed by one command:
+```
+> npm install
+```
+
+We use Grunt to run tasks. You should install `grunt-cli` package as a global package to run Grunt tasks:
+```
+> npm install -g grunt-cli
+```
+
+## Test changes before push
+
+Just run this command in the terminal:
+```
+> grunt
+```
+
+The Grunt is configured to check code using code linters; it also executes
+core tests. Make sure this commands exited w/o errors before pushing
+the code. Otherwise, please fix all issues and run this command again (ESLint
+is able to fix almost all issues, though).
+
+If you write a connector, you can add a test for connector.
+All tests are placed in `tests/connectors/` directory. You can run a single test
+for connector by the following command:
+```
+> grunt test:connector
+```
+where `connector` is a filename of test file.
+Make sure connector and test files have the same name.
+
+To test changes in a browser you can install the extension as an [unpacked one][1]. You can
+specify source directory to install it in this way; no other actions
+(complie etc) are not requred.
+
+[1]: https://github.com/david-sabata/web-scrobbler#unpacked-extension
