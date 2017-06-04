@@ -1,14 +1,22 @@
 In case something goes wrong and the extension is not working as you expect it to do, you will be asked for some logs. Here are steps to get them.
 
-1. Open [chrome://extensions/](chrome://extensions/) and check the **Developer mode** checkbox on the top right corner. ![](http://i.imgur.com/csfRPRf.png)
+### Chrome
 
-2. Look for "Last.fm extension". There will be a **background page** link, which you need to click.![](http://i.imgur.com/r1ZMfMM.png)
+1. Open [chrome://extensions/](chrome://extensions/) and check the "Developer mode" checkbox on the top right corner.
+![Imgur](http://i.imgur.com/csfRPRf.png)
 
-1. A popup pops up, in which you need to switch to the **Console**. There are logs from the extension.
+2. Look for "Last.fm Scrobbler". There will be a "background page" link, which you need to click.
+![Imgur](http://i.imgur.com/r1ZMfMM.png)
 
-![](http://i.imgur.com/iokzu34.png)
+3. A popup pops up, in which you need to switch to the "Console" tab. There are logs from the extension.
+![Imgur](http://i.imgur.com/iokzu34.png)
 
+### Firefox
 
+1. Open [about:addons](about:addons) and select "Debug addons".
+![Imgur](http://i.imgur.com/9iRArpK.png)
+2. Look for "Last.fm Scrobbler" entry, then select "Debug" button.
+![Imgur](http://i.imgur.com/lOhiTNf.png)
 
 Within these logs, you can find a pattern. Every time you navigate to a supported page, responsible connector reports it is activated. The row will be similar to this: `connector YouTube matched for http://www.youtube.com/watch?v=3VvZskrI9S0`.
 From this row on, up to the next "connector matched..." everything is related to the mentioned page.
