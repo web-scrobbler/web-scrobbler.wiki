@@ -1,5 +1,7 @@
 In case something goes wrong and the extension is not working as you expect it to do, you will be asked for some logs. Here are steps to get them.
 
+**Note**: please do not paste logs in GitHub comment body directly; use pastebin service instead (e.g. [this one](https://pastebin.mozilla.org)).
+
 ### Chrome
 
 1. Open [chrome://extensions/](chrome://extensions/) and check the "Developer mode" checkbox on the top right corner.
@@ -31,5 +33,3 @@ Sometimes there's something wrong with the code that communicates with the web s
 2. Select "Console" tab.
 
 Copy all these logs and post them too.
-
-**Note**: please do not paste logs in GitHub comment body directly; use pastebin service instead (e.g. [this one](https://pastebin.com)).
