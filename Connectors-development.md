@@ -92,8 +92,6 @@ The `util` module contains some useful functions which make the connectors devel
 * [`connectors/daytrotter.js`][4] — an example of how to configure selectors for multiple players.
 * [`connectors/vk.js`][5] + [`connectors/vk-dom-inject.js`][6] — use a custom script to get the song metadata, which could be useful in some cases.
 
-To sum it up - connector only notifies about a song which has started playing. **And it has to notify even when the Artist-Track information is obviously wrong!** This enables the core to set up timer to scrobble and to give user possibility to fix the song information by themselves.
-
 ## How to name connector file
 
 1. The connector filename should match the second-level (or lower-level) domain of the service, e.g. for `youtube.com` correct name is `youtube.js`. Don't include top-level domain (TLD) in the filename except in the case specified below.
@@ -105,6 +103,9 @@ To sum it up - connector only notifies about a song which has started playing. *
 Feel free to name the connector in another way, if current rules dont't fit or reduce readability.
 
 ## Footnote
+
+To sum it up, the connector only collects a song data and notifies about a song which has started playing. **And it has to notify even when the song data is obviously wrong!** This enables the core to set up timer to scrobble and to give user possibility to fix the song information by themselves.
+
 If you don't understand firstly have a look at the existing V2 connectors ([`/connectors/`][3]). Alternatively feel free to create a ticket and ask for help, or a PR with your current progress and there will be people willing to help you out!
 
 [1]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/radionomy.js
