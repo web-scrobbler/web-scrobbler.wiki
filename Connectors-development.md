@@ -97,7 +97,7 @@ The `util` module contains some useful functions which make the connectors devel
 1. The connector filename should match the second-level (or lower-level) domain of the service, e.g. for `youtube.com` correct name is `youtube.js`. Don't include top-level domain (TLD) in the filename except in the case specified below.
 2. If two different connectors covers different services with the same domains, but different TLDs, the connector filename should contain both domain and TLD joined by dot symbol, e.g. `example.com.js` and `example.org.js`.
 3. If the service uses hostname which contains lower-level domains, they should be joined by hyphen symbol in reversed order, e.g. `yandex-radio.js` for `radio.yandex.ru`, `spotify-open.js` for `open.spotify.com`.
-4. If the TDL is a part of the service name (e.g. Listen.moe), include it in the connector filename (`listen.moe.js`).
+4. If the TLD is a part of the service name (e.g. Listen.moe), include it in the connector filename (`listen.moe.js`).
 5. If the company uses the same players (player libraries/engines) for different services (e.g. Wonder, Radiotunes), use the domain of primary service (company name, player library/engine name) for the connector name.
 
 Feel free to name the connector in another way, if current rules dont't fit or reduce readability.
