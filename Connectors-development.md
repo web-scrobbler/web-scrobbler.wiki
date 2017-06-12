@@ -25,6 +25,8 @@ However the [base connector][2] extensible enough to allow for more advanced beh
 * Adding observers to watch for when the player is loaded into the DOM.
 * Custom triggers for state changes.
 
+All connectors are listed in the [`core/connectors.js`][7] file. If you develop a new connector, you should add it to the list. Read the header in the `core/connectors.js` file for further information.
+
 ### Tips
 
 * Don't trim result in getter functions. It's done in the core.
@@ -111,3 +113,4 @@ If you don't understand firstly have a look at the existing V2 connectors ([`/co
 [4]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/daytrotter.js
 [5]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/vk.js
 [6]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/vk-dom-inject.js
+[7]: https://github.com/david-sabata/web-scrobbler/blob/master/core/connectors.js
