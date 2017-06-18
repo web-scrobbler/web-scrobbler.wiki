@@ -44,6 +44,23 @@ Connector.getArtist = function() {
     return $('.artist').attr('data') || null;
 };
 ```
+* Prefer to use selectors instead of getter functions.
+```js
+// Good
+Connector.trackSelector = '#track';
+// or
+Connector.getTrack = function() {
+   // We cannot use selectors
+   return $('#track').attr('data');
+};
+
+// Bad
+Connector.getTrack = function() {
+   // This is default implementation of BaseConnector function
+   // and it is redundant
+   return $('#track').text();
+};
+```
 
 * Use `Connector.getArtistTrack` function if artist and track info are placed into the single element.
 
