@@ -62,6 +62,33 @@ Connector.getTrack = function() {
 };
 ```
 
+* Prefer selectors to getter functions. Combine selectors and `MetadataFilter` object to modify text.
+
+```js
+// Good
+Connector.trackSelector = '.track';
+
+Connector.filter = new MetadataFilter({
+    track: cleanupTrack
+});
+
+function cleanupTrack(text) {
+    // A lot of cleanup code
+    // This code is called if track title is changed
+    // ...
+    return text;
+}
+
+// Bad
+Connector.getTrack = function() {
+    let text = $('.track').text();
+    // A lot of cleanup code
+    // This code is called on every DOM change
+    // ...
+    return text;
+}
+```
+
 * Use `Connector.getArtistTrack` function if artist and track info are placed into the single element.
 
 ```js
