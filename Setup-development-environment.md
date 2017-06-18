@@ -10,6 +10,7 @@ Then, install dev dependencies. All dependencies can be installed by one command
 ```
 > npm install
 ```
+Note that minimum required version of Node.js is v6.0.0.
 
 We use Grunt to run tasks. You should install `grunt-cli` package as a global package to run Grunt tasks:
 ```
