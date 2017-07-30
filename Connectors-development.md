@@ -7,8 +7,6 @@ These can be implemented in as little as a couple of lines:
 ```js
 'use strict';
 
-/* global Connector */
-
 Connector.playerSelector = '#player';
 
 Connector.artistTrackSelector = '#player div.rad-tracks > ul > li';
