@@ -115,8 +115,6 @@ The metadata filter is an object that changes song metadata using filter functio
 
 You can use custom filter by defining `Connector.filter` property:
 ```js
-/* global Connector, MetadataFilter */
-
 // A filter that converts song info to upper case
 Connector.filter = new MetadataFilter({all: (text) => {
     return text.toUpperCase();
