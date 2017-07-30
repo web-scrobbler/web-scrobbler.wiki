@@ -25,7 +25,7 @@ Just run this command in the terminal:
 ```
 
 The Grunt is configured to check code using code linters; it also executes
-core tests. Make sure this commands exited w/o errors before pushing
+core tests. Make sure this command exited w/o errors before pushing
 the code. Otherwise, please fix all issues and run this command again (ESLint
 is able to fix almost all issues, though).
 
