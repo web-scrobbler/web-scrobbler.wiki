@@ -53,9 +53,3 @@ for connector by the following command:
 ```
 where `connector` is a filename of test file.
 Make sure connector and test files have the same name.
-
-To test changes in a browser you can install the extension as an [unpacked one][1]. You can
-specify source directory to install it in this way; no other actions
-(complie etc) are not requred.
-
-[1]: https://github.com/david-sabata/web-scrobbler#unpacked-extension
