@@ -17,6 +17,22 @@ We use Grunt to run tasks. You should install `grunt-cli` package as a global pa
 > npm install -g grunt-cli
 ```
 
+## Compile and build the extension
+
+Although the extension can be used as an unpacked one w/o any compilation process, it's recommended to compile it to apply browser-specific changes. You can compile the extension by a following way:
+```
+// grunt compile:browser
+> grunt compile:firefox
+> grunt compile:chrome
+```
+
+The compiled extension is located in `build` directory.
+
+Use `clean` command to remove compiled sources:
+```
+> grunt clean
+```
+
 ## Test changes before push
 
 Just run this command in the terminal:
