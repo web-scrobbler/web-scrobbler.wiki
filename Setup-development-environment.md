@@ -26,7 +26,7 @@ Although the extension can be used as an unpacked one w/o any compilation proces
 > grunt compile:chrome
 ```
 
-The compiled extension is located in `build` directory.
+The compiled extension is located in `build` directory. You can install the extension from this directory using [this (Chrome)][1] or [this (Firefox)][2] guides.
 
 Use `clean` command to remove compiled sources:
 ```
@@ -53,3 +53,6 @@ for connector by the following command:
 ```
 where `connector` is a filename of test file.
 Make sure connector and test files have the same name.
+
+[1]: https://github.com/david-sabata/web-scrobbler/wiki/Install-an-unpacked-extension
+[2]: https://github.com/david-sabata/web-scrobbler/wiki/Install-a-temporary-add-on
