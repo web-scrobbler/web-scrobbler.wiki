@@ -15,13 +15,13 @@ First, you should reproduce an issue you're experiencing. After that follow the 
 ### Chrome
 
 1. Open [chrome://extensions/](chrome://extensions/) and check the "Developer mode" checkbox on the top right corner.
-![Imgur](http://i.imgur.com/csfRPRf.png)
+![Imgur](https://i.imgur.com/YS3Yq5N.png)
 
 2. Look for "Last.fm Scrobbler" and click on "background page" link.
-![Imgur](http://i.imgur.com/r1ZMfMM.png)
+![Imgur](https://i.imgur.com/Su4AfIZ.png)
 
 3. Select the "Console" tab in the opened window. There are debug logs of the extension.
-![Imgur](http://i.imgur.com/iokzu34.png)
+![Imgur](https://i.imgur.com/ZCMyzWg.png)
 
 ### Firefox
 
