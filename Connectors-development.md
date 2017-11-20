@@ -42,7 +42,7 @@ Connector.getArtist = function() {
     return $('.artist').attr('data') || null;
 };
 ```
-* Prefer to use selectors instead of getter functions.
+* Prefer selectors to getter functions.
 ```js
 // Good
 Connector.trackSelector = '#track';
@@ -60,7 +60,7 @@ Connector.getTrack = function() {
 };
 ```
 
-* Prefer selectors to getter functions. Combine selectors and `MetadataFilter` object to modify text.
+* Combine selectors and `MetadataFilter` object to modify text.
 
 ```js
 // Good
