@@ -17,4 +17,4 @@ Welcome to the Last.fm Scrobbler wiki!
 [2]: https://github.com/david-sabata/web-scrobbler/wiki/How-to-debug-the-extension
 [3]: https://github.com/david-sabata/web-scrobbler/wiki/Privacy-policy
 [4]: https://github.com/david-sabata/web-scrobbler/wiki/Custom-URL-patterns
-[5]: https://github.com/web-scrobbler/web-scrobbler/wiki/Translations-via-Transifex
+[5]: https://github.com/web-scrobbler/web-scrobbler/wiki/Translate-the-extension
