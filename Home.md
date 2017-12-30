@@ -2,9 +2,9 @@ Welcome to the Last.fm Scrobbler wiki!
 
 ## Development
 * [Setup development environment][0]
-* [Connectors development][1]
 * [How to debug the extension][2]
-* [Translations via Transifex][5]
+* [Connectors development][1]
+* [Translate the extension][5]
 
 ## Usage
 * [Custom URL patterns][4]
@@ -17,4 +17,4 @@ Welcome to the Last.fm Scrobbler wiki!
 [2]: https://github.com/david-sabata/web-scrobbler/wiki/How-to-debug-the-extension
 [3]: https://github.com/david-sabata/web-scrobbler/wiki/Privacy-policy
 [4]: https://github.com/david-sabata/web-scrobbler/wiki/Custom-URL-patterns
-[5]: https://www.transifex.com/web-scrobbler/web-scrobbler/
+[5]: https://github.com/web-scrobbler/web-scrobbler/wiki/Translations-via-Transifex
