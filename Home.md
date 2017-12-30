@@ -2,7 +2,7 @@ Welcome to the Last.fm Scrobbler wiki!
 
 ## Development
 * [Setup development environment][0]
-* [How to debug the extension][2]
+* [Debug the extension][2]
 * [Connectors development][1]
 * [Translate the extension][5]
 
