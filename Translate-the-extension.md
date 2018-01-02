@@ -4,7 +4,8 @@ Here are steps to translate the extension to a specific language.
 
 1. Join [our team][1] on Transifex.
 2. Translate the `messages.json` file using Transifex web interface.
-3. Open a new pull request with proposed changes.
+3. Download the target `message.json` file, add it to repository, commit and push changes.
+4. Open a new pull request with proposed changes.
 
 Althought you can copy source translation and translate this copy to another language using a text editor on your PC, Transifex is preferred to make new translations.
 
