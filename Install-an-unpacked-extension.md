@@ -8,4 +8,4 @@ Here is a short guide how to install an unpacked extension on Google Chrome or C
 
 ![Imgur](http://i.imgur.com/Sf9x66i.png)
 
-3. Click on the "Load unpacked extension" button and select the location you have saved the source.
+3. Click on the "Load unpacked extension" button and select the `web-scrobber/src` directory located at the place you have saved the source.
