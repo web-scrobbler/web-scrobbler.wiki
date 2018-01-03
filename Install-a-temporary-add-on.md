@@ -8,6 +8,6 @@ An installed extension will work while Firefox is opened. Once you close the bro
 
 ![Imgur](https://i.imgur.com/cI6y7iw.png)
 
-3. Turn the "Enable add-on debugging" checkbox, click on the "Load Temporary Add-on" button and select the location you have saved the source. Note that it's recommended to compile sources for Firefox browser.
+3. Turn the "Enable add-on debugging" checkbox, click on the "Load Temporary Add-on" button and select the `web-scrobbler/src` directory located at the place you have saved the source code. Note that it's recommended to compile sources for Firefox browser.
 
 ![Imgur](https://i.imgur.com/vH2f52S.png)
