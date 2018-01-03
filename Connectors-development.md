@@ -148,10 +148,10 @@ To sum it up, the connector only collects a song data and notifies about a song 
 
 If you don't understand firstly have a look at the existing V2 connectors ([`/connectors/`][3]). Alternatively feel free to create a ticket and ask for help, or a PR with your current progress and there will be people willing to help you out!
 
-[1]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/radionomy.js
-[2]: https://github.com/david-sabata/web-scrobbler/blob/master/core/content/connector.js
-[3]: https://github.com/david-sabata/web-scrobbler/tree/master/connectors/
-[4]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/daytrotter.js
-[5]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/vk.js
-[6]: https://github.com/david-sabata/web-scrobbler/blob/master/connectors/vk-dom-inject.js
-[7]: https://github.com/david-sabata/web-scrobbler/blob/master/core/connectors.js
+[1]: https://github.com/david-sabata/web-scrobbler/blob/master/src/connectors/radionomy.js
+[2]: https://github.com/david-sabata/web-scrobbler/blob/master/src/core/content/connector.js
+[3]: https://github.com/david-sabata/web-scrobbler/tree/master/src/connectors/
+[4]: https://github.com/david-sabata/web-scrobbler/blob/master/src/connectors/daytrotter.js
+[5]: https://github.com/david-sabata/web-scrobbler/blob/master/src/connectors/vk.js
+[6]: https://github.com/david-sabata/web-scrobbler/blob/master/src/connectors/vk-dom-inject.js
+[7]: https://github.com/david-sabata/web-scrobbler/blob/master/src/core/connectors.js
