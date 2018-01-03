@@ -64,11 +64,12 @@ Connector.getTrack = function() {
 
 ```js
 // Good
-Connector.trackSelector = '.track';
-
-Connector.filter = new MetadataFilter({
+const filter = new MetadataFilter({
     track: cleanupTrack
 });
+
+Connector.trackSelector = '.track';
+Connector.applyFilter(filter);
 
 function cleanupTrack(text) {
     // A lot of cleanup code
@@ -116,9 +117,14 @@ The metadata filter is an object that changes song metadata using filter functio
 You can use custom filter by defining `Connector.filter` property:
 ```js
 // A filter that converts song info to upper case
-Connector.filter = new MetadataFilter({all: (text) => {
+const filter = new MetadataFilter({all: (text) => {
     return text.toUpperCase();
 }});
+
+// Use this function to apply the filter to default one
+Connector.applyFilter(filter);
+// or replace default one (not recommended in most cases)
+Connector.filter = filter;
 ```
 
 You can find documentation of this module in the `filter.js` file.
