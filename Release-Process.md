@@ -1,7 +1,5 @@
 This document describes the process in how the extension is published.
 
-We use `grunt-bump`
-
 Publishing should be done automatically via Travis, however there is still a way to do this process manually.
 
 ## Travis CI 
