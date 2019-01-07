@@ -4,13 +4,16 @@ Here are steps to translate the extension to a specific language.
 
 1. Join [our team][1] on Transifex.
 2. Translate the `messages.json` file using Transifex web interface.
-3. Download the target `message.json` file, add it to repository, commit and push changes.
-4. Open a new pull request with proposed changes.
+3. Download the target `message.json` file, add it to repository, commit and push changes.  
+You can download the file using Transifex web interface, or [`tx`][4] tool by running `tx pull -l LANG` in the project working directory.  
+Note that `tx pull` won't pull the translation if the local file is newer that the one on the Transifex server. To force pull you can use `-f` flag: `tx pull -l LANG -f`.
+4. Commit and push changes, then open a new pull request with proposed changes.
 
-Althought you can copy source translation and translate this copy to another language using a text editor on your PC, Transifex is preferred to make new translations.
+Althought you can copy source translation and translate this copy to another language using a text editor on your PC, Transifex is required to make and update translations.
 
-Note that Transifex disallow to edit source translation, so it's should be edited manually using any text editor.
+Note that Transifex disallow to edit source translation, so it should be edited manually using any text editor.
 
 [1]: https://www.transifex.com/web-scrobbler/web-scrobbler/
 [2]: https://docs.transifex.com/getting-started/translators/
 [3]: https://www.transifex.com/
+[4]: https://docs.transifex.com/client/introduction
