@@ -1,1 +1,1 @@
-TBD
+This document describes the process in how the extension is published.
