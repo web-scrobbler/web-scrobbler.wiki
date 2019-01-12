@@ -6,7 +6,7 @@ Publishing should be done automatically via Travis, however there is still a way
 
 This is the default way deploys should be carried out.
 
-## Prerequisites
+### Prerequisites
 
 Create a new file `.publish/github.json` with the following structure.
 
@@ -18,7 +18,7 @@ Create a new file `.publish/github.json` with the following structure.
 
 Where `<token>` is the value of a personal token generated with [full repo access][1].
 
-## Release
+### Release
 
 Ensure that you are on master and have the latest master branch checked out.
 
