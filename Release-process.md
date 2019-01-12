@@ -18,6 +18,8 @@ Create a new file `.publish/github.json` with the following structure.
 
 Where `<token>` is the value of a personal token generated with [full repo access][1].
 
+## Release
+
 Ensure that you are on master and have the latest master branch checked out.
 
 Then run: 
