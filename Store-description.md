@@ -23,5 +23,5 @@ See the options page for more information.
 
 You can view a list of supported websites here.
 
-###Privacy policy
+### Privacy policy
 The extension uses Google Analytics to track its installs and usage. It collects play/scrobble/error events only. But it does not track visits of any particular pages. It also does not access your personal data on any of supported websites.
