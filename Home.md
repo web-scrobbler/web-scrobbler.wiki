@@ -1,4 +1,4 @@
-Welcome to the Last.fm Scrobbler wiki!
+Welcome to the Web Scrobbler wiki!
 
 ## Development
 * [Setup development environment][0]
