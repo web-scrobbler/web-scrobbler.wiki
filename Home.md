@@ -5,7 +5,7 @@ Welcome to the Last.fm Scrobbler wiki!
 * [Debug the extension][2]
 * [Connectors development][1]
 * [Translate the extension][5]
-* [Release process][6]
+* [Development process][6]
 ## Usage
 * [Custom URL patterns][4]
 
@@ -18,4 +18,4 @@ Welcome to the Last.fm Scrobbler wiki!
 [3]: https://github.com/web-scrobbler/web-scrobbler/blob/master/src/PRIVACY.md
 [4]: https://github.com/david-sabata/web-scrobbler/wiki/Custom-URL-patterns
 [5]: https://github.com/web-scrobbler/web-scrobbler/wiki/Translate-the-extension
-[6]: https://github.com/web-scrobbler/web-scrobbler/wiki/Release-process
+[6]: https://github.com/web-scrobbler/web-scrobbler/wiki/Development-process
