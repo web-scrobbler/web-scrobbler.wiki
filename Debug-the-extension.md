@@ -1,6 +1,6 @@
 In case something goes wrong and the extension is not working as you expect it to do, you will be asked for some logs. 
 
-First, you should reproduce an issue you're experiencing. After that follow the steps placed below to get debug logs.
+First, you should reproduce an issue you're experiencing. **It's important to reproduce the issue before copying logs.** After that follow the steps placed below to get debug logs.
 
 **Note**: please do not paste logs in GitHub comment body directly; use pastebin service instead (e.g. [this one](https://pastebin.mozilla.org)). As an option, you can use `details` tag to make collapsible code block:
 ```html
