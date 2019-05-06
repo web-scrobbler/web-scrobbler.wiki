@@ -1,4 +1,6 @@
-An installed extension will work while Firefox is opened. Once you close the browser, the extension will be unloaded.
+**Note:** An installed extension will work while Firefox is opened. Once you close the browser, the extension will be unloaded.
+
+To install the extension temporarily follow these steps:
 
 1. Click on hamburger icon and select the "Add-ons" menu item.
 
