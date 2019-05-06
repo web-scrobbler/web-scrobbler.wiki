@@ -52,6 +52,7 @@ Connector.getTrack = function() {
    return $('#track').attr('data');
 };
 
+
 // Bad
 Connector.getTrack = function() {
    // This is default implementation of BaseConnector function
@@ -77,6 +78,7 @@ function cleanupTrack(text) {
     // ...
     return text;
 }
+
 
 // Bad
 Connector.getTrack = function() {
