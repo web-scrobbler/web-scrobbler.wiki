@@ -123,8 +123,6 @@ const filter = new MetadataFilter({all: (text) => {
 
 // Use this function to apply the filter to default one
 Connector.applyFilter(filter);
-// or replace default one (not recommended in most cases)
-Connector.filter = filter;
 ```
 
 You can find documentation of this module in the `filter.js` file.
