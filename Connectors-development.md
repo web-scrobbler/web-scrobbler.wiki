@@ -35,13 +35,13 @@ All connectors are listed in the [`core/connectors.js`][7] file. If you develop 
 
 ```js
 // Good
-Connector.getArtist = function() {
+Connector.getArtist = () => {
     return $('.artist').attr('data');
 };
 
 
 // Bad
-Connector.getArtist = function() {
+Connector.getArtist = () => {
     return $('.artist').attr('data') || null;
 };
 ```
@@ -50,14 +50,14 @@ Connector.getArtist = function() {
 // Good
 Connector.trackSelector = '#track';
 // or
-Connector.getTrack = function() {
+Connector.getTrack = () => {
    // We cannot use selectors
    return $('#track').attr('data');
 };
 
 
 // Bad
-Connector.getTrack = function() {
+Connector.getTrack = () => {
    // This is default implementation of BaseConnector function
    // and it is redundant
    return $('#track').text();
@@ -84,7 +84,7 @@ function cleanupTrack(text) {
 
 
 // Bad
-Connector.getTrack = function() {
+Connector.getTrack = () => {
     let text = $('.track').text();
     // A lot of cleanup code
     // This code is called on every DOM change
@@ -99,18 +99,19 @@ Connector.getTrack = function() {
 // Good
 Connector.artistTrack = '.artist-track';
 // or
-Connector.getArtistTrack = function() {
-    // This approach is used when artistTrack string can't be obtained via `jQuery.text` function
+Connector.getArtistTrack = () => {
+    // This approach is used when artistTrack string
+    // can't be obtained via `jQuery.text` function
     let artistTrack = $('.artist-track').attr('data');
     return Util.splitArtistTrack(artistTrack);
 };
 
 
 // Bad
-Connector.getArtist = function() {
+Connector.getArtist = () => {
     return $('.artist-track').text().split('-')[0];
 };
-Connector.getTrack = function() {
+Connector.getTrack = () => {
     return $('.artist-track').text().split('-')[1];
 };
 ```
