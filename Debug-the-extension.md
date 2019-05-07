@@ -1,14 +1,35 @@
+## Introducion
+
 In case something goes wrong and the extension is not working as you expect it to do, you will be asked for some logs. 
 
 First, you should reproduce an issue you're experiencing. **It's important to reproduce the issue before copying logs.** After that follow the steps placed below to get debug logs.
 
 **Note**: please do not paste logs in GitHub comment body directly; use pastebin service instead (e.g. [this one](https://pastebin.mozilla.org)). As an option, you can use `details` tag to make collapsible code block:
-```html
+````html
 <details>
-  <summary>Debug log</summary>
-  Here is content of debug log
-</details>
+  <summary>Debug log</summary><p>
+  Here is the content of debug log:
+
+  ```
+  Paste debug log here.
+  ```
+</p></details>
+````
+
+### Example
+<details>
+  <summary>Debug log</summary><p>
+  Here is the content of debug log:
+
 ```
+chrome.storage.Core = {
+  "appVersion": "2.16.3"
+}
+Bind Last.fm scrobbler
+Unable to bind Libre.fm
+Unable to bind ListenBrainz
+```
+</p></details>
 
 ## Logs of background scripts
 
