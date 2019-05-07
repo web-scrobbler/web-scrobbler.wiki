@@ -3,7 +3,6 @@
 To install the extension temporarily follow these steps:
 
 1. Click on the hamburger icon and select the "Add-ons" menu item.
-
 2. Click on the cog icon and select the "Debug Add-ons" item.
 
 ![Imgur](https://i.imgur.com/hPZ0g0W.png)
