@@ -30,6 +30,8 @@ All connectors are listed in the [`core/connectors.js`][7] file. If you develop 
 
 ## Tips
 
+Here is a collection of basic tips that help to implement connectors.
+
 * Don't trim result in getter functions. It's done in the core.
 * Don't use `|| null` check in getter functions. It's already done in the core.
 
