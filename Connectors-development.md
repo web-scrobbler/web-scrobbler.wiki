@@ -4,7 +4,7 @@ Connectors are the components that are developed for a particular website to tal
 
 You don't need knowledge of how Chrome extensions work, but it could help if you want to dive deeper in to the core and implement new functionality and change behavior.
 
-# Implementation
+## Implementation
 
 These can be implemented in as little as a couple of lines:
 
