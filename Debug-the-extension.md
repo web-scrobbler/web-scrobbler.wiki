@@ -1,4 +1,4 @@
-## introduction
+## Introduction
 
 In case something goes wrong and the extension is not working as you expect it to do, you will be asked for some logs. 
 
