@@ -1,4 +1,4 @@
-## Introducion
+## Introduction
 
 Connectors are the components that are developed for a particular website to talk to the core. They setup the selectors and logic that analyses the webpage (for example a YouTube video) and extracts the relevant meta data to scrobble.
 
