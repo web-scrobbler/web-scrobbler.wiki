@@ -35,21 +35,25 @@ Unable to bind ListenBrainz
 
 ### Chrome
 
-1. Open [chrome://extensions/](chrome://extensions/) and check the "Developer mode" checkbox on the top right corner.
-![Imgur](https://i.imgur.com/YS3Yq5N.png)
+1. Open the "Extensions" page (chrome://extensions/) in the browser and turn on the "Developer mode".
+2. Look for "Web Scrobbler" and click on the "background page" link.
 
-2. Look for "Last.fm Scrobbler" and click on "background page" link.
-![Imgur](https://i.imgur.com/Su4AfIZ.png)
+![Imgur](https://i.imgur.com/irRl5Ky.png)
 
 3. Select the "Console" tab in the opened window. There are debug logs of the extension.
+
 ![Imgur](https://i.imgur.com/ZCMyzWg.png)
 
 ### Firefox
 
-1. Open [about:addons](about:addons) and select "Debug addons".
-![Imgur](http://i.imgur.com/9iRArpK.png)
-2. Look for "Last.fm Scrobbler" entry, then select "Debug" button.
-![Imgur](http://i.imgur.com/lOhiTNf.png)
+1. Click on the hamburger icon and select the "Add-ons" menu item.
+2. Click on the cog icon and select the "Debug Add-ons" item.
+
+![Imgur](https://i.imgur.com/hPZ0g0W.png)
+
+3. Look for the "Web Scrobbler" entry, then click on "Debug" button.
+
+![Imgur](https://i.imgur.com/JI34Vg2.png)
 
 Within these logs, you can find a pattern. Every time you navigate to a supported page, responsible connector reports it is activated. The row will be similar to this:
 ```
