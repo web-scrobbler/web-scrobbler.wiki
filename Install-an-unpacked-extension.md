@@ -1,4 +1,4 @@
-**Note:** Extensions installed as unpacked aren't update automatically. To update the extension you should download it and install as unpacked again.
+**Note:** Extensions installed as unpacked aren't updated automatically. To update the extension you should download it and install as unpacked again.
 
 Here is a short guide how to install an unpacked extension on Google Chrome or Chromium-based browsers (e.g. Opera, Vivaldi).
 
