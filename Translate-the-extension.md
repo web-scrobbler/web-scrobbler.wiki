@@ -4,7 +4,7 @@ Here are steps to translate the extension to a specific language.
 
 1. Join [our team][1] on Transifex.
 2. Translate the `messages.json` file using Transifex web interface.
-3. Download the target `message.json` file, add it to repository, commit and push changes.  
+3. Download the target `message.json` file and add it to repository.  
 You can download the file using Transifex web interface, or [`tx`][4] tool by running `tx pull -l LANG` in the project working directory.  
 Note that `tx pull` won't pull the translation if the local file is newer that the one on the Transifex server. To force pull you can use `-f` flag: `tx pull -l LANG -f`.
 4. Commit and push changes, then open a new pull request with proposed changes.
