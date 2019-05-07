@@ -1,6 +1,10 @@
+## Introducion
+
 Connectors are the components that are developed for a particular website to talk to the core. They setup the selectors and logic that analyses the webpage (for example a YouTube video) and extracts the relevant meta data to scrobble.
 
 You don't need knowledge of how Chrome extensions work, but it could help if you want to dive deeper in to the core and implement new functionality and change behavior.
+
+# Implementation
 
 These can be implemented in as little as a couple of lines:
 
@@ -16,7 +20,6 @@ Connector.playButtonSelector = '.jp-play';
 
 _see [`/connectors/radionomy.js`][1]_
 
-
 However the [base connector][2] extensible enough to allow for more advanced behavior such as:
 
 * Overwriting the default artist/track separators.
@@ -25,7 +28,7 @@ However the [base connector][2] extensible enough to allow for more advanced beh
 
 All connectors are listed in the [`core/connectors.js`][7] file. If you develop a new connector, you should add it to the list. Read the header in the `core/connectors.js` file for further information.
 
-### Tips
+## Tips
 
 * Don't trim result in getter functions. It's done in the core.
 * Don't use `|| null` check in getter functions. It's already done in the core.
@@ -112,7 +115,7 @@ Connector.getTrack = function() {
 };
 ```
 
-### Metadata filters
+## Metadata filters
 
 The metadata filter is an object that changes song metadata using filter function. Some filter functions are already in `filter` module; you can create your own filter functions, though. Also, there are several filter objects available out-of-the-box, e.g. the one which removes unnecessary garbage from Youtube video titles. You can use these objects, as well as filter functions, in your own connectors.
 
@@ -129,11 +132,11 @@ Connector.applyFilter(filter);
 
 You can find documentation of this module in the `filter.js` file.
 
-### Utility functions
+## Utility functions
 
 The `util` module contains some useful functions which make the connectors development easier. Check the `util.js` file for documentation.
 
-### Examples of good connectors
+## Examples of good connectors
 
 * [`connectors/daytrotter.js`][4] — an example of how to configure selectors for multiple players.
 * [`connectors/vk.js`][5] + [`connectors/vk-dom-inject.js`][6] — use a custom script to get the song metadata, which could be useful in some cases.
