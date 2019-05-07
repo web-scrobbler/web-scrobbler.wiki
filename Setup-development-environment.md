@@ -1,4 +1,4 @@
-## Setup
+## Setup environment
 
 Firstly, clone the project repository:
 ```
