@@ -1,4 +1,8 @@
+## Introduction
+
 We use [Transifex][3] to maintain translations of this project. If you are not familiar with this service, you can read [Transifex Documentation][2] to get started.
+
+## Translate the extension
 
 Here are steps to translate the extension to a specific language.
 
@@ -11,7 +15,11 @@ Note that `tx pull` won't pull the translation if the local file is newer that t
 
 Althought you can copy source translation and translate this copy to another language using a text editor on your PC, Transifex is required to make and update translations.
 
-Note that Transifex disallows to edit source translation, so it should be edited manually using any text editor. Transifex updates source translation automatically from the project repository; you should update source translation by pushing changes to the master branch only.
+## Update source translation
+
+Transifex does not allow to edit source translation, so it should be edited manually using any text editor.
+
+Transifex is set up to update source translations automatically from the project repository; you should update source translation by pushing changes to the master branch only.
 
 [1]: https://www.transifex.com/web-scrobbler/web-scrobbler/
 [2]: https://docs.transifex.com/getting-started/translators/
