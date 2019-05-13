@@ -11,7 +11,7 @@ Note that `tx pull` won't pull the translation if the local file is newer that t
 
 Althought you can copy source translation and translate this copy to another language using a text editor on your PC, Transifex is required to make and update translations.
 
-Note that Transifex disallows to edit source translation, so it should be edited manually using any text editor.
+Note that Transifex disallows to edit source translation, so it should be edited manually using any text editor. Transifex updates source translation automatically from the project repository; you should update source translation by pushing changes to the master branch only.
 
 [1]: https://www.transifex.com/web-scrobbler/web-scrobbler/
 [2]: https://docs.transifex.com/getting-started/translators/
