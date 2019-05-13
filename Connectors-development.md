@@ -141,7 +141,7 @@ The `util` module contains some useful functions which make the connectors devel
 
 ## Examples of good connectors
 
-* [`connectors/daytrotter.js`][4] — an example of how to configure selectors for multiple players.
+* [`connectors/douban-artists.js`][4] — an example of how to configure selectors for multiple players.
 * [`connectors/vk.js`][5] + [`connectors/vk-dom-inject.js`][6] — use a custom script to get the song metadata, which could be useful in some cases.
 
 ## How to name connector file
@@ -163,7 +163,7 @@ If you don't understand firstly have a look at the existing V2 connectors ([`/co
 [1]: https://github.com/david-sabata/web-scrobbler/blob/master/src/connectors/radionomy.js
 [2]: https://github.com/david-sabata/web-scrobbler/blob/master/src/core/content/connector.js
 [3]: https://github.com/david-sabata/web-scrobbler/tree/master/src/connectors/
-[4]: https://github.com/david-sabata/web-scrobbler/blob/master/src/connectors/daytrotter.js
+[4]: https://github.com/david-sabata/web-scrobbler/blob/master/src/connectors/douban-artists.js
 [5]: https://github.com/david-sabata/web-scrobbler/blob/master/src/connectors/vk.js
 [6]: https://github.com/david-sabata/web-scrobbler/blob/master/src/connectors/vk-dom-inject.js
 [7]: https://github.com/david-sabata/web-scrobbler/blob/master/src/core/connectors.js
