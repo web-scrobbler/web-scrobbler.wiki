@@ -24,6 +24,14 @@ Then run:
 
 Where `<type>` is any input valid for [grunt-bump][0] normally `major`, `minor`, or `patch`.
 
+This command will do the following actions:
+1. Update the extension version in the manifest file.
+2. Commit changes, create a new tag for the new version.
+3. Push the commit and the tag to upstream.
+4. Publish the draft release of this version on GitHub.
+
+After the new tag is pushed to upstream, Travis CI automatically deploys new version of extension in Chrome Web Store and AMO.
+
 ### Manual release
 
 This method is not recommended to use.
