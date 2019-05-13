@@ -156,9 +156,9 @@ Feel free to name the connector in another way, if current rules dont't fit or r
 
 ## Footnote
 
-To sum it up, the connector only collects a song data and notifies about a song which has started playing. **And it has to notify even when the song data is obviously wrong!** This enables the core to set up timer to scrobble and to give user possibility to fix the song information by themselves.
+To sum it up, the connector collects track data from a website only. Everything else is done inside the extension core.
 
-If you don't understand firstly have a look at the existing V2 connectors ([`/connectors/`][3]). Alternatively feel free to create a ticket and ask for help, or a PR with your current progress and there will be people willing to help you out!
+If you don't understand firstly have a look at the existing connectors ([`/connectors/`][3]). Alternatively feel free to create a ticket and ask for help, or a PR with your current progress and there will be people willing to help you out!
 
 [1]: https://github.com/david-sabata/web-scrobbler/blob/master/src/connectors/radionomy.js
 [2]: https://github.com/david-sabata/web-scrobbler/blob/master/src/core/content/connector.js
