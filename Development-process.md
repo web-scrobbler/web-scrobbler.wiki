@@ -2,7 +2,7 @@ This document describes the process in how the extension is developed.
 
 ## GitHub drafts
 
-After publishing a new version of the extension, we make a release draft for the next one, where we note changes. The name of the draft should be in a semver format. The idea is a release draft is reserved for a future release tag.
+Before publishing a new version of the extension, we make a release draft for this version, where we note changes. The draft name should be in a semver format. The idea is a release draft is reserved for a future release tag.
 
 This draft will be released automatically if a tag with the same name is pushed to the repository.
 
