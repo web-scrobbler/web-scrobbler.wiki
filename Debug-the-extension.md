@@ -12,18 +12,18 @@ The basic actions to get proper logs:
 **Note**: please do not paste logs in GitHub comment body directly; use pastebin service instead (e.g. [this one](https://pastebin.mozilla.org)). As an option, you can use `details` tag to make collapsible code block:
 ````html
 <details>
-  <summary>Debug log</summary><p>
+  <summary>Debug log</summary>
   Here is the content of debug log:
 
   ```
   Paste debug log here.
   ```
-</p></details>
+</details>
 ````
 
 ### Example of collapsible debug log
 <details>
-  <summary>Debug log</summary><p>
+  <summary>Debug log</summary>
   Here is the content of debug log:
 
 ```
@@ -34,7 +34,7 @@ Bind Last.fm scrobbler
 Unable to bind Libre.fm
 Unable to bind ListenBrainz
 ```
-</p></details>
+</details>
 
 ## Logs of background scripts
 
