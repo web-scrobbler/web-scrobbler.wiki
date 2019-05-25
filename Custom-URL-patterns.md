@@ -23,3 +23,5 @@ not match `https://example.com/`. To make the pattern match both URLs, let's use
 as well, as the first one.
 
 [1]: https://developer.chrome.com/extensions/match_patterns
+
+JAYSMOOV
