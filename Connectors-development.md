@@ -122,7 +122,7 @@ Connector.getTrack = () => {
 
 The metadata filter is an object that changes song metadata using filter function. Some filter functions are already in `filter` module; you can create your own filter functions, though. Also, there are several filter objects available out-of-the-box, e.g. the one which removes unnecessary garbage from Youtube video titles. You can use these objects, as well as filter functions, in your own connectors.
 
-You can use custom filter by defining `Connector.filter` property:
+You can apply custom filter by using `Connector.applyFilter` function:
 ```js
 // A filter that converts song info to upper case
 const filter = new MetadataFilter({all: (text) => {
