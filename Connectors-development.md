@@ -141,8 +141,8 @@ The `util` module contains some useful functions which make the connectors devel
 
 ## Examples of good connectors
 
-* [`connectors/douban-artists.js`][4] — an example of how to configure selectors for multiple players.
-* [`connectors/vk.js`][5] + [`connectors/vk-dom-inject.js`][6] — use a custom script to get the song metadata, which could be useful in some cases.
+* [`douban-artists.js`][4] — an example of how to configure selectors for multiple players.
+* [`vk.js`][5] + [`vk-dom-inject.js`][6] — use an injected script to get track info.
 
 ## How to name connector file
 
