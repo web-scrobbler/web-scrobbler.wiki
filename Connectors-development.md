@@ -156,7 +156,7 @@ Feel free to name the connector in another way, if current rules dont't fit or r
 
 ## Footnote
 
-To sum it up, the connector collects track data from a website only. Everything else is done inside the extension core.
+To sum it up, the basic connector implementation provides selectors/functions to collect track info from a website. Everything else is done by the base connector object and the extension core.
 
 If you don't understand firstly have a look at the existing connectors ([`/connectors/`][3]). Alternatively feel free to create a ticket and ask for help, or a PR with your current progress and there will be people willing to help you out!
 
