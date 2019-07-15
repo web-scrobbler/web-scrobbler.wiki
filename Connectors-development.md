@@ -77,7 +77,7 @@ Connector.artistSelector = '.artist';
 ```
 All getters use `Util.getTextFromSelectors` by default. Feel free to use this function in your connectors.
 
-## Tips
+## Tips and recommendations
 
 Here is a collection of basic tips that help to implement connectors.
 
@@ -165,6 +165,25 @@ Connector.getArtist = () => {
 Connector.getTrack = () => {
     return $('.artist-track').text().split('-')[1];
 };
+```
+
+* Use `Util.debugLog` function for debug messages in release version:
+```js
+/*
+ * Debug messages will be prefixed, and will be able to be filtered.
+ * Feel free to use console.log for debugging.
+ */
+function initConnector() {
+    if (isMainPlayer()) {
+        Util.debugLog('Use main player');
+        initPropsFormMainPlayer();
+    } else if (isAlbumPlayer()) {
+        Util.debugLog('Use main player');
+        initPropsFormAlbumPlayer();
+    } else {
+        Util.debugLog('Found no player!', 'warn');
+    }
+}
 ```
 
 ## Metadata filters
