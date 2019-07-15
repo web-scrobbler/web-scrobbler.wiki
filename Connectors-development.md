@@ -32,8 +32,7 @@ All connectors are listed in the [`core/connectors.js`][7] file. If you develop 
 
 We improved Connector API to allow developers to write new connectors much easier:
 
-- Added support for arrays of selectors
-Now you can define multiple selectors:
+- Added support for arrays of selectors. Now you can define multiple selectors:
 ```js
 // The text of first non-empty element will be used.
 Connector.artistSelector = [
