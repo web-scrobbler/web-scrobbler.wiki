@@ -75,7 +75,7 @@ Connector.artistSelector = '.artist';
 // Previous behaviour: artist is "ArtistArtist"
 // Current behaviour: artist is "Artist"
 ```
-All getters use `Util.getTextFromSelectors` by default. Feel free to use this function in your connectors.
+All getters use `Util.getTextFromSelectors` function by default. Feel free to use this function in your connectors.
 
 ## Tips and recommendations
 
