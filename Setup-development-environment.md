@@ -45,14 +45,5 @@ core tests. Make sure this command exited w/o errors before pushing
 the code. Otherwise, please fix all issues and run this command again (ESLint
 is able to fix almost all issues, though).
 
-If you write a connector, you can add a test for connector.
-All tests are placed in `tests/connectors/` directory. You can run a single test
-for connector by the following command:
-```
-> grunt test:connector
-```
-where `connector` is a filename of test file.
-Make sure connector and test files have the same name.
-
 [1]: https://github.com/david-sabata/web-scrobbler/wiki/Install-an-unpacked-extension
 [2]: https://github.com/david-sabata/web-scrobbler/wiki/Install-a-temporary-add-on
