@@ -9,6 +9,8 @@ The basic actions to get proper logs:
 2. Reproduce the issue.
 3. Get debug logs and post them.
 
+Make sure not to open other (non-related to the issue) tabs to avoid adding unnecessary information in logs.
+
 **Note**: please do not paste logs in GitHub comment body directly; use pastebin service instead (e.g. [this one](https://pastebin.mozilla.org)). As an option, you can use `details` tag to make collapsible code block:
 ````html
 <details>
