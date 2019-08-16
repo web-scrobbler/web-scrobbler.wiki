@@ -11,7 +11,7 @@ The basic actions to get proper logs:
 
 Make sure not to open other (non-related to the issue) tabs to avoid adding unnecessary information in logs.
 
-**Note**: please do not paste logs in GitHub comment body directly; use pastebin service instead (e.g. [this one](https://pastebin.mozilla.org)). As an option, you can use `details` tag to make collapsible code block:
+**Note**: please do not paste logs in GitHub comment body directly; use a pastebin service instead (e.g. [this one][pastebin]). As an option, you can use `details` tag to make collapsible code block:
 ````html
 <details>
   <summary>Debug log</summary>
@@ -78,3 +78,5 @@ If you can't reauthenticate via the button in the options page, please provide t
 2. Expand "Accounts" section, sign out and sign in to your account(s).
 3. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> combination.
 4. Select "Console" tab and copy all logs.
+
+[pastebin]: https://pastebin.com/
