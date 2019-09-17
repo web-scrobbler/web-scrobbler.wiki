@@ -11,6 +11,8 @@ Here are steps to translate the extension to a specific language.
 1. Join [our team][1] on Transifex.
 2. Translate the `messages.json` file using Transifex web interface.
 
+**TODO**: Change this because of Transifex integration (we need to test how it works before change this document).
+
 ### Make a pull request with translated file
 
 1. Download the translated `message.json` file and add it to repository.  
