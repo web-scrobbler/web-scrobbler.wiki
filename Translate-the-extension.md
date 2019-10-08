@@ -11,7 +11,7 @@ Here are steps to translate the extension to a specific language.
 
 Other actions, e.g. submitting a new PR with changes, are not required.
 
-The project on Transifex is configured to sync changes automatically. So, although you can copy source translation and translate this copy to another language using a text editor on your PC, Transifex is **required** to make and update translations.
+The project is configured to sync translations automatically if they are verified. So, although you can copy source translation and translate this copy to another language using a text editor on your PC, Transifex is **required** to make and update translations.
 
 ## Update source translation
 
@@ -22,4 +22,3 @@ Transifex is set up to update source translations automatically from the project
 [1]: https://www.transifex.com/web-scrobbler/web-scrobbler/
 [2]: https://docs.transifex.com/getting-started/translators/
 [3]: https://www.transifex.com/
-[4]: https://docs.transifex.com/client/introduction
