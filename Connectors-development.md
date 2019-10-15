@@ -28,6 +28,10 @@ However the [base connector][2] extensible enough to allow for more advanced beh
 
 All connectors are listed in the [`core/connectors.js`][7] file. If you develop a new connector, you should add it to the list. Read the header in the `core/connectors.js` file for further information.
 
+## New in v2.24.0
+
+Added the `id` property for supported websites. Read below how to assign IDs for new connectors.
+
 ## New in v2.21.0
 
 We improved Connector API to allow developers to write new connectors much easier:
@@ -220,6 +224,18 @@ The `util` module contains some useful functions which make the connectors devel
 5. If the company uses the same players (player libraries/engines) for different services (e.g. Wonder, Radiotunes), use the domain of primary service (company name, player library/engine name) for the connector name.
 
 Feel free to name the connector in another way, if current rules dont't fit or reduce readability.
+
+## How to assign ID for a website
+
+Usually, the `id` property equals both the connector filename and the second-level domain of the website.
+
+In cases when the connector file named in a different way, you should use second-level domain as `id` value.
+
+Examples:
+1. YouTube: connector filename is `youtube.js` and connector id is `youtube` (the connector filename and the second-level domain are equal).
+2. Yandex.Radio: the connector filename is `yandex-music.js`, but connector id is `yandex-radio` (the connector is shared between two websites).
+
+**Note**: Assign a proper ID carefully, as it will be used internally by the extension later. Renaming IDs is not recommended.
 
 ## Footnote
 
