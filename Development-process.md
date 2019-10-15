@@ -8,9 +8,9 @@ This draft will be released automatically if a tag with the same name is pushed 
 
 ## Releases
 
-Publishing is done automatically via Travis CI on tag create, however there is still a way to do this process manually.
+Publishing is done automatically via GitHub Actions on tag create, however there is still a way to do this process manually.
 
-### Travis CI
+### GitHub Actions
 
 This is the default way deploys should be carried out.
 
@@ -19,18 +19,17 @@ Ensure that you are on master and have the latest master branch checked out.
 Then run: 
 
 ```sh
-> ./node_modules/.bin/grunt release:<type>
+> npx grunt release:<type>
 ```
 
-Where `<type>` is any input valid for [grunt-bump][0] normally `major`, `minor`, or `patch`.
+where `<type>` is any input valid for [grunt-bump][0] normally `major`, `minor`, or `patch`.
 
 This command will do the following actions:
 1. Update the extension version in the manifest file.
 2. Commit changes, create a new tag for the new version.
 3. Push the commit and the tag to upstream.
-4. Publish the draft release of this version on GitHub.
 
-After the new tag is pushed to upstream, Travis CI automatically deploys new version of extension in Chrome Web Store and AMO.
+After the new tag is pushed to upstream, the new version of the extension is published on Chrome Web Store and Addons.Mozilla.org automatically, as well as the draft release of this version is published on GitHub.
 
 ### Manual release
 
