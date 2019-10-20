@@ -19,7 +19,7 @@ Ensure that you are on master and have the latest master branch checked out.
 Then run: 
 
 ```sh
-> npx grunt release:<type>
+> yarn run grunt release:<type>
 ```
 
 where `<type>` is any input valid for [grunt-bump][0] normally `major`, `minor`, or `patch`.
