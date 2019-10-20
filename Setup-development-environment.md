@@ -30,7 +30,7 @@ Use `clean` command to remove compiled sources:
 
 ## Test changes before push
 
-Just run this command in the terminal:
+Just run these commands in the terminal:
 ```
 > yarn run grunt lint
 > yarn run grunt test
