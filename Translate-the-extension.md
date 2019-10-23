@@ -7,11 +7,11 @@ We use [Transifex][3] to maintain translations of this project. If you are not f
 Here are steps to translate the extension to a specific language.
 
 1. Join [our team][1] on Transifex.
-2. Translate the `messages.json` file using Transifex web interface.
+2. Translate resources using Transifex web interface.
 
 Other actions, e.g. submitting a new PR with changes, are not required.
 
-The project is configured to sync translations automatically if they are verified. So, although you can copy source translation and translate this copy to another language using a text editor on your PC, Transifex is **required** to make and update translations.
+The project is configured to sync verified translations automatically. So, although you can copy source translation and translate this copy to another language using a text editor on your PC, Transifex is **required** to make and update translations.
 
 ## Update source translation
 
