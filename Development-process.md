@@ -14,15 +14,14 @@ Publishing is done automatically via GitHub Actions on tag create, however there
 
 This is the default way deploys should be carried out.
 
-Ensure that you are on master and have the latest master branch checked out.
+Ensure that you are on the latest `master` (or patch) branch.
 
 Then run: 
 
 ```sh
 > yarn run grunt release:<type>
 ```
-
-where `<type>` is any input valid for [grunt-bump][0] normally `major`, `minor`, or `patch`.
+where `<type>` is any input valid for [grunt-bump][grunt-bump] normally `major`, `minor`, or `patch`.
 
 This command will do the following actions:
 1. Update the extension version in the manifest file.
@@ -30,6 +29,8 @@ This command will do the following actions:
 3. Push the commit and the tag to upstream.
 
 After the new tag is pushed to upstream, the new version of the extension is published on Chrome Web Store and Addons.Mozilla.org automatically, as well as the draft release of this version is published on GitHub.
+
+The list of supported websites [The extension website][website] is updated automatically on every release.
 
 ### Manual release
 
@@ -41,5 +42,5 @@ It's strongly recommended to use separate branches to publish patch updates. The
 
 If you want to use a commit from `master` in patch version, you can cherry-pick it using `git cherry-pick %commit%` when you're on patch branch.
 
-[0]: https://github.com/vojtajina/grunt-bump
-[1]: https://semver.org/
+[grunt-bump]: https://github.com/vojtajina/grunt-bump
+[website]: https://web-scrobbler.github.io/
