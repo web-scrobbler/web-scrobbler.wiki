@@ -12,27 +12,32 @@ Then, install dev dependencies. We use Yarn to maintain dependencies, so they ca
 ```
 The minimal Node.js version is specified in the `package.json` file.
 
-## Compile and build the extension
+## Build and packing the extension
 
-Although the extension can be used as an unpacked one w/o any compilation process, it's recommended to compile it to apply browser-specific changes. You can compile the extension by a following way:
-```
-> yarn run grunt compile:firefox
-or
-> yarn run grunt compile:chrome
-```
-
-The compiled extension is located in `build` directory. You can install the extension from this directory using [this (Chrome)][1] or [this (Firefox)][2] guides.
-
-Building is just packing compiled sources in a zipball:
+Although the extension can be used as an unpacked one w/o any compilation process, it's recommended to build it to apply browser-specific changes. You can build the extension by a following way:
 ```
 > yarn run grunt build:firefox
 or
 > yarn run grunt build:chrome
 ```
 
-Use `clean` command to remove compiled sources:
+The built extension is located in `build` directory. You can install the extension from this directory using [this (Chrome)][1] or [this (Firefox)][2] guides.
+
+If you want to pack the extension in a zipball, you can use these commands:
 ```
-> yarn run grunt clean
+> yarn run grunt dist:firefox
+or
+> yarn run grunt dist:chrome
+```
+The target file is located in the root directory of the project.
+
+Use `clean` command to remove `build` directory:
+```
+> yarn run grunt clean:build
+```
+or to remove the packed extension:
+```
+> yarn run grunt clean:dist
 ```
 
 ## Test changes before push
@@ -43,7 +48,7 @@ Just run these commands in the terminal:
 > yarn run grunt test
 ```
 
-Make sure these commands exit w/o errors before pushing the code. Otherwise, please fix all issues and run this command again (ESLint is able to fix almost all issues, though).
+Make sure these commands exit w/o errors before pushing the code. Otherwise, please fix all issues and run this command again. Note that ESLint is able to fix almost all issues related to JavaScript code.
 
 [1]: https://github.com/david-sabata/web-scrobbler/wiki/Install-an-unpacked-extension
 [2]: https://github.com/david-sabata/web-scrobbler/wiki/Install-a-temporary-add-on
