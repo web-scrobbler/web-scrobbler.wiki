@@ -10,18 +10,25 @@ Then, install dev dependencies. We use Yarn to maintain dependencies, so they ca
 ```
 > yarn install
 ```
-Note that minimum required version of Node.js is v10.0.0.
+The minimal Node.js version is specified in the `package.json` file.
 
 ## Compile and build the extension
 
 Although the extension can be used as an unpacked one w/o any compilation process, it's recommended to compile it to apply browser-specific changes. You can compile the extension by a following way:
 ```
-// yarn run grunt compile:browser
 > yarn run grunt compile:firefox
+or
 > yarn run grunt compile:chrome
 ```
 
 The compiled extension is located in `build` directory. You can install the extension from this directory using [this (Chrome)][1] or [this (Firefox)][2] guides.
+
+Building is just packing compiled sources in a zipball:
+```
+> yarn run grunt build:firefox
+or
+> yarn run grunt build:chrome
+```
 
 Use `clean` command to remove compiled sources:
 ```
