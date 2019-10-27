@@ -38,7 +38,9 @@ This method is not recommended to use.
 
 ### Patch releases
 
-It's strongly recommended to use separate branches to publish patch updates. The format of the branch name follows a semver format; begins with `v` prefix and has `x` instead of patch number, e.g. `v2.12.x`.
+Generally, patch releases should contains bugfixes only. As an exception, they could contain a new connector for a popular website.
+
+It's **strongly recommended** to use separate branches to publish patch updates. The format of the branch name follows a semver format; begins with `v` prefix and has `x` instead of patch number, e.g. `v2.12.x`.
 
 If you want to use a commit from `master` in patch version, you can cherry-pick it using `git cherry-pick %commit%` when you're on patch branch.
 
