@@ -30,7 +30,7 @@ This command will do the following actions:
 
 After the new tag is pushed to upstream, the new version of the extension is published on Chrome Web Store and Addons.Mozilla.org automatically, as well as the draft release of this version is published on GitHub.
 
-The list of supported websites [The extension website][website] is updated automatically on every release.
+The list of supported websites on the extension [website][website] is updated automatically on every release.
 
 ### Manual release
 
