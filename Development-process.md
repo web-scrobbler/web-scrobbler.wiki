@@ -35,6 +35,16 @@ The list of supported websites on the extension [website][website] is updated au
 ### Manual release
 
 This method is not recommended to use.
+```sh
+> yarn run grunt release:<type>
+> yarn run grunt publish:chrome
+> yarn run grunt publish:firefox
+# (optional, could be done manually)
+> yarn run grunt github_release
+```
+Note that you must have environment variables set up in the `.env` file.
+
+The list of supported websites won't be updated. You should either run `resources` workflow manually, or push the changes on your own.
 
 ### Patch releases
 
