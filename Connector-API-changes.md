@@ -1,0 +1,78 @@
+## v2.24.0
+
+Added the `id` property for supported websites. Read below how to assign IDs for new connectors.
+
+Added the `Util.extractImageUrlFromSelectors` function to get image URL from elements.
+
+Added the `Util.processSoundCloudTrack` function to process track names for SoundCloud-based websites.
+
+## v2.23.0
+
+Remaining time is now used to calculate song duration if it's missing.
+
+## v2.21.0
+
+Improved Connector API to allow developers to write new connectors much easier:
+
+- Added support for arrays of selectors. Now you can define multiple selectors:
+```js
+// The text of first non-empty element will be used.
+Connector.artistSelector = [
+    '.artist', '[data="artist"]' 
+];
+```
+
+- Added support for pause button selector:
+```js
+// If the element matches `.pause-icon` selector is visible,
+// the connnector sets playing state to paused.
+Connector.pauseButtonSelector = '.pause-icon';
+```
+
+- Added support for albumArtist property:
+```js
+Connector.albumArtistSelector = '.albumArtist';
+// or
+Connector.getAlbumArtist = () => {
+    return $('[data="albumArtist"]).attr('content');
+};
+```
+
+- Updated behaviour of default getters.
+Previously, if some selector is defined, and the respective getter wasn't overriden, the getter returned the text of all elements matched the selector. Now the getter returns the text of first non-empty element matched by the selector:
+```html
+<!-- Website code -->
+<div class="player">
+    <span class="artist">Artist name</span>
+</div>
+<div class="miniplayer">
+    <span class="artist">Artist name</span>
+</div>
+```
+```js
+// Connector code
+Connector.artistSelector = '.artist';
+
+// Previous behaviour: artist is "ArtistArtist"
+// Current behaviour: artist is "Artist"
+```
+All getters use `Util.getTextFromSelectors` function by default. Feel free to use this function in your connectors.
+
+## v2.17.0
+
+Reorganized usage of metadata filters:
+- The `Connector.filter` property is now for internal use;
+- The `Connector.applyFilter` function should be called to apply your own filters.
+
+## v2.4.0
+
+Changed configuring of custom metadata filters:
+- Use the `Connector.applyFilter` function to apply your own metadata filter;
+- Use the `Connector.filter` property to apply YouTube or Remastered filter;
+- Use the `MetadataFilter.extend` function to merge two metadata filters.
+
+## v2.3.0
+
+Extended Connector API. Added two new functions:
+- `Connector.injectScript`, which allows to inject a custom script into a page and setup event listener.
+- `Connector.onScriptEvent`, which is called when the custom script sends an event. This function is supposed to be overriden.
