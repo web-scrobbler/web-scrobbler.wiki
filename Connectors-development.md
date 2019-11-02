@@ -137,6 +137,25 @@ function initConnector() {
 }
 ```
 
+- Use either `Connector.playButtonSelector` or `Connector.pauseButtonSelector`, but not both:
+```js
+/*
+ * These properties are used to detect the playing state,
+ * so using both ones is redundant.
+ */
+
+// Good
+Connector.playButtonSelector = '.play';
+// or
+Connector.playButtonSelector = '.pause';
+
+
+// Bad
+Connector.playButtonSelector = '.play';
+
+Connector.playButtonSelector = '.pause';
+```
+
 ## Metadata filters
 
 The metadata filter is an object that changes song metadata using filter function. Some filter functions are already in `filter` module; you can create your own filter functions, though. Also, there are several filter objects available out-of-the-box, e.g. the one which removes unnecessary garbage from Youtube video titles. You can use these objects, as well as filter functions, in your own connectors.
