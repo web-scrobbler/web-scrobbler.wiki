@@ -28,58 +28,6 @@ However the [base connector][2] extensible enough to allow for more advanced beh
 
 All connectors are listed in the [`core/connectors.js`][7] file. If you develop a new connector, you should add it to the list. Read the header in the `core/connectors.js` file for further information.
 
-## New in v2.24.0
-
-Added the `id` property for supported websites. Read below how to assign IDs for new connectors.
-
-## New in v2.21.0
-
-We improved Connector API to allow developers to write new connectors much easier:
-
-- Added support for arrays of selectors. Now you can define multiple selectors:
-```js
-// The text of first non-empty element will be used.
-Connector.artistSelector = [
-    '.artist', '[data="artist"]' 
-];
-```
-
-- Added support for pause button selector:
-```js
-// If the element matches `.pause-icon` selector is visible,
-// the connnector sets playing state to paused.
-Connector.pauseButtonSelector = '.pause-icon';
-```
-
-- Added support for albumArtist property:
-```js
-Connector.albumArtistSelector = '.albumArtist';
-// or
-Connector.getAlbumArtist = () => {
-    return $('[data="albumArtist"]).attr('content');
-};
-```
-
-- Updated behaviour of default getters.
-Previously, if some selector is defined, and the respective getter wasn't overriden, the getter returned the text of all elements matched the selector. Now the getter returns the text of first non-empty element matched by the selector:
-```html
-<!-- Website code -->
-<div class="player">
-    <span class="artist">Artist name</span>
-</div>
-<div class="miniplayer">
-    <span class="artist">Artist name</span>
-</div>
-```
-```js
-// Connector code
-Connector.artistSelector = '.artist';
-
-// Previous behaviour: artist is "ArtistArtist"
-// Current behaviour: artist is "Artist"
-```
-All getters use `Util.getTextFromSelectors` function by default. Feel free to use this function in your connectors.
-
 ## Tips and recommendations
 
 Here is a collection of basic tips that help to implement connectors.
@@ -210,6 +158,10 @@ You can find documentation of this module in the `filter.js` file.
 
 The `util` module contains some useful functions which make the connectors development easier. Check the `util.js` file for documentation.
 
+## Connector API changes
+
+Connector API changes are listed in [this page][api-changes].
+
 ## Examples of good connectors
 
 * [`douban-artists.js`][4] — an example of how to configure selectors for multiple players.
@@ -250,3 +202,5 @@ If you don't understand firstly have a look at the existing connectors ([`/conne
 [5]: https://github.com/david-sabata/web-scrobbler/blob/master/src/connectors/vk.js
 [6]: https://github.com/david-sabata/web-scrobbler/blob/master/src/connectors/vk-dom-inject.js
 [7]: https://github.com/david-sabata/web-scrobbler/blob/master/src/core/connectors.js
+
+[api-changes]: https://github.com/web-scrobbler/web-scrobbler/wiki/Connector-API-changes
