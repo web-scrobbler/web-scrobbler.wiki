@@ -19,7 +19,7 @@ Ensure that you are on the latest `master` (or patch) branch.
 Then run: 
 
 ```sh
-> yarn run grunt release:<type>
+> npx grunt release:<type>
 ```
 where `<type>` is any input valid for [grunt-bump][grunt-bump] normally `major`, `minor`, or `patch`.
 
@@ -36,11 +36,11 @@ The list of supported websites on the extension [website][website] is updated au
 
 This method is not recommended to use.
 ```sh
-> yarn run grunt release:<type>
-> yarn run grunt publish:chrome
-> yarn run grunt publish:firefox
-# (optional, could be done manually)
-> yarn run grunt github_release
+> npx grunt release:<type>
+> npx grunt publish:chrome
+> npx grunt publish:firefox
+# (optional step, could be done manually)
+> npx grunt github_release
 ```
 Note that you must have environment variables set up in the `.env` file.
 
