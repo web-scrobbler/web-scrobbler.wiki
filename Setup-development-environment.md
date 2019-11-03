@@ -2,7 +2,7 @@
 
 Firstly, clone the project repository:
 ```
-> git clone https://github.com/david-sabata/web-scrobbler.git
+> git clone https://github.com/web-scrobbler/web-scrobbler.git
 > cd web-scrobbler
 ```
 
