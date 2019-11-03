@@ -1,13 +1,13 @@
 ## Setup environment
 
 Firstly, clone the project repository:
-```
+```sh
 > git clone https://github.com/web-scrobbler/web-scrobbler.git
 > cd web-scrobbler
 ```
 
 Then, install dev dependencies. We use Yarn to maintain dependencies, so they can be installed in a following way:
-```
+```sh
 > yarn install
 ```
 The minimal Node.js version is specified in the `package.json` file.
@@ -15,16 +15,16 @@ The minimal Node.js version is specified in the `package.json` file.
 ## Build and packing the extension
 
 Although the extension can be used as an unpacked one w/o any compilation process, it's recommended to build it to apply browser-specific changes. You can build the extension by a following way:
-```
+```sh
 > yarn run grunt build:firefox
-or
+# or
 > yarn run grunt build:chrome
 ```
 
 The built extension is located in `build` directory. You can install the extension from this directory using [this (Chrome)][1] or [this (Firefox)][2] guides.
 
 If you want to pack the extension in a zipball, you can use these commands:
-```
+```sh
 > yarn run grunt dist:firefox
 or
 > yarn run grunt dist:chrome
@@ -32,18 +32,18 @@ or
 The target file is located in the root directory of the project.
 
 Use `clean` command to remove `build` directory:
-```
+```sh
 > yarn run grunt clean:build
 ```
 or to remove the packed extension:
-```
+```sh
 > yarn run grunt clean:dist
 ```
 
 ## Test changes before push
 
 Just run these commands in the terminal:
-```
+```sh
 > yarn run grunt lint
 > yarn run grunt test
 ```
