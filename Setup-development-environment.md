@@ -10,7 +10,7 @@ Then, install development dependencies; they can be installed in a following way
 ```sh
 > npm install
 ```
-The minimal Node.js version is specified in the `.nvmrc` file.
+The minimal Node.js version is specified in the `.nvmrc` file. We recommend using either [nvm][3] or [fnm][4] which will make it easier for you to manage multiple node versions and switching versions between projects.
 
 ## Build and packing the extension
 
@@ -52,3 +52,5 @@ Make sure these commands exit w/o errors before pushing the code. Otherwise, ple
 
 [1]: https://github.com/david-sabata/web-scrobbler/wiki/Install-an-unpacked-extension
 [2]: https://github.com/david-sabata/web-scrobbler/wiki/Install-a-temporary-add-on
+[3]: https://github.com/nvm-sh/nvm
+[4]: https://github.com/Schniz/fnm
