@@ -1,3 +1,16 @@
+## v2.25.0
+
+Added the `Connector.getTrackInfo` function. This function is useful in cases when a track info is placed in a single source; so you can return the track info by accessing this source once:
+
+```js
+Connector.getTrackInfo = () => {
+    const [artist, track, album] = getTrackInfo();
+    return { artist, track, album };
+};
+```
+
+Removed `Util.makeEmptyArtistTrack` function. The result of this function was used as a fallback value in the overriden `Connector.getArtistTrack` functions. Now you can freely return `null` in the `Connector.getArtistTrack` function ans similar ones.
+
 ## v2.24.0
 
 Added the `id` property for supported websites. Read below how to assign IDs for new connectors.
