@@ -1,16 +1,27 @@
 Welcome to the Web Scrobbler wiki!
 
 ## Development
+
 * [Setup development environment][0]
-* [Debug the extension][2]
 * [Connectors development][1]
+* [Connector API changes][ApiChanges]
+* [Debug the extension][2]
 * [Translate the extension][5]
 * [Development process][6]
+
 ## Usage
+
 * [Custom URL patterns][4]
+* [Install as temporary add-on][TempAddon]
+* [Install as unpacked extension][UnpackedExt]
 
 ## Other
+
 * [Privacy policy][3]
+
+[ApiChanges]: https://github.com/web-scrobbler/web-scrobbler/wiki/Connector-API-changes
+[TempAddon]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-a-temporary-add-on
+[UnpackedExt]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-an-unpacked-extension
 
 [0]: https://github.com/david-sabata/web-scrobbler/wiki/Setup-development-environment
 [1]: https://github.com/david-sabata/web-scrobbler/wiki/Connectors-development
