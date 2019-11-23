@@ -1,6 +1,6 @@
 ## Download builds via GitHub Actions
 
-Builds are automatically uploaded as workflow artifacts on each commit. If you are familiar with GitHub Actions, you can download artifacts of **Build** workflow. Otherwise, follow the instruction below to download builds.
+Builds are automatically uploaded as workflow artifacts on each push. If you are familiar with GitHub Actions, you can download artifacts of **Build** workflow. Otherwise, follow the instruction below to download builds.
 
 1. Open [Actions][Actions] tab.
 2. You can see a list of workflows. Each **Build** workflow contains builds attached you can download and use. Workflows executed against `master` branch are more stable; workflows executed against other branches are often experimental. Select the target workflow to download attached builds; if you doubt, you can choose the latest workflow from [this list][BuildMasterOnly].
