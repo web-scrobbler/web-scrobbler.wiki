@@ -2,7 +2,7 @@
 
 Extensions installed as unpacked aren't updated automatically. To update the extension you should download it and install as unpacked again.
 
-## Download builds
+## Download the extension
 
 Follow [these instructions][GetBuilds] to get extension builds.
 
