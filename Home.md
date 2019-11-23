@@ -12,6 +12,7 @@ Welcome to the Web Scrobbler wiki!
 ## Usage
 
 * [Custom URL patterns][4]
+* [How to get builds][GetBuilds]
 * [Install as temporary add-on][TempAddon]
 * [Install as unpacked extension][UnpackedExt]
 
@@ -20,6 +21,7 @@ Welcome to the Web Scrobbler wiki!
 * [Privacy policy][3]
 
 [ApiChanges]: https://github.com/web-scrobbler/web-scrobbler/wiki/Connector-API-changes
+[GetBuilds]: https://github.com/web-scrobbler/web-scrobbler/wiki/How-to-get-builds
 [TempAddon]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-a-temporary-add-on
 [UnpackedExt]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-an-unpacked-extension
 
