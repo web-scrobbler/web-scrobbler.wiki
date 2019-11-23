@@ -6,7 +6,7 @@ Firstly, clone the project repository:
 > cd web-scrobbler
 ```
 
-Then, install development dependencies; they can be installed in a following way:
+Then, install dependencies; they can be installed in a following way:
 ```sh
 > npm install
 ```
