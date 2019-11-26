@@ -11,7 +11,7 @@ Here are steps to translate the extension to a specific language.
 
 Other actions, e.g. submitting a new PR with changes, are not required.
 
-The project is configured to sync verified translations automatically. So, although you can copy source translation and translate this copy to another language using a text editor on your PC, Transifex is **required** to make and update translations.
+The project is configured to sync reviewed translations automatically. So, although you can copy source translation and translate this copy to another language using a text editor on your PC, Transifex is **required** to make and update translations.
 
 ## Update source translation
 
