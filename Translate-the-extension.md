@@ -20,5 +20,5 @@ Transifex does not allow to edit source translation, so it should be edited manu
 Transifex is set up to update source translations automatically from the project repository; you should update source translation by pushing changes to the master branch only.
 
 [1]: https://www.transifex.com/web-scrobbler/web-scrobbler/
-[2]: https://docs.transifex.com/getting-started/translators/
+[2]: https://docs.transifex.com/getting-started-1/translators
 [3]: https://www.transifex.com/
