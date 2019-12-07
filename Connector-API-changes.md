@@ -35,7 +35,7 @@ Connector.getTrackInfo = () => {
 ```
 
 
-Removed `Util.makeEmptyArtistTrack` function. The result of this function was used as a fallback value in the overriden `Connector.getArtistTrack` functions. Now you can freely return `null` in the `Connector.getArtistTrack` function ans similar ones.
+Removed `Util.makeEmptyArtistTrack` function. The result of this function was used as a fallback value in the overriden `Connector.getArtistTrack` functions. Now you can freely return `null` in the `Connector.getArtistTrack` function and similar ones.
 
 ## v2.24.0
 
