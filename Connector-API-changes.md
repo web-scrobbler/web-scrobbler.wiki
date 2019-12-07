@@ -1,3 +1,20 @@
+## v2.26.0
+
+Added a new function to check if a current track is a podcast:
+```js
+Connector.isPodcast = () => {
+    // ...
+};
+```
+The core has a new (optional) feature to skip podcasts, and it's uses the value returned by this function to detect if a track is podcast actually.
+
+Default implementation of the function returns `false`; override this function for more complex behavior only.
+
+If you implement a connector for a website contains podcasts only, make sure to return `true` always:
+```js
+Connector.isPodcast = () => true;
+```
+
 ## v2.25.0
 
 Added the `Connector.getTrackInfo` function. This function is useful in cases when a track info is placed in a single source; so you can return the track info by accessing this source once:
