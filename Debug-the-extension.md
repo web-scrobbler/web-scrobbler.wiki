@@ -71,9 +71,9 @@ Sometimes there's something wrong with the code that communicates with the web s
 
 Copy all these logs and post them too.
 
-## Reauthentication
+## Logs of the options page
 
-If you can't reauthenticate via the button in the options page, please provide the options page logs:
+If you can't authenticate via the "Sign in" link in the options page, or have issues with the extension options, please provide the options page logs:
 1. Open the options page.
 2. Expand "Accounts" section, sign out and sign in to your account(s).
 3. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> combination.
