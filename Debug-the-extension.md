@@ -5,7 +5,7 @@ In case something goes wrong and the extension is not working as you expect it t
 First, you should reproduce an issue you're experiencing. **It's important to reproduce the issue before copying logs.**
 
 The basic actions to get proper logs:
-1. **Close the browser and launch is again.**
+1. **Close the browser and launch it again.**
 2. Reproduce the issue.
 3. Get debug logs and post them.
 
