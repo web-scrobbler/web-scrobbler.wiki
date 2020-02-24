@@ -5,11 +5,11 @@ In case something goes wrong and the extension is not working as you expect it t
 First, you should reproduce an issue you're experiencing. **It's important to reproduce the issue before copying logs.**
 
 The basic actions to get proper logs:
-1. Launch the browser.
+1. **Close the browser and launch is again.**
 2. Reproduce the issue.
 3. Get debug logs and post them.
 
-Make sure not to open other (non-related to the issue) tabs to avoid adding unnecessary information in logs.
+**Make sure not to open other (non-related to the issue) tabs to avoid adding unnecessary information in logs.**
 
 **Note**: please do not paste logs in GitHub comment body directly; use a pastebin service instead (e.g. [this one][pastebin]). As an option, you can use `details` tag to make collapsible code block:
 ````html
