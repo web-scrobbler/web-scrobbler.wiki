@@ -14,6 +14,6 @@ Here is a short guide how to install an unpacked extension on Google Chrome or C
 
 ![Imgur](https://i.imgur.com/xdchdQa.png)
 
-2. Click on the "Load unpacked" button and select the directory where the build extension is placed.
+2. Click on the "Load unpacked" button and select the directory where the built extension is placed.
 
 [GetBuilds]: https://github.com/web-scrobbler/web-scrobbler/wiki/How-to-get-builds
