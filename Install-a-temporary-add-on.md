@@ -15,7 +15,7 @@ Follow these steps to install the extension as a temporary add-on:
 
 ![Imgur](https://i.imgur.com/hPZ0g0W.png)
 
-3. Turn on the "Enable add-on debugging" option, then click on the "Load Temporary Add-on" button and select the directory where the build extension is placed.
+3. Turn on the "Enable add-on debugging" option, then click on the "Load Temporary Add-on" button and select the directory where the built extension is placed.
 
 ![Imgur](https://i.imgur.com/wAdOuZH.png)
 
