@@ -2,14 +2,12 @@
 
 Builds are automatically uploaded as workflow artifacts on each push. If you are familiar with GitHub Actions, you can download artifacts of **Build** workflow. Otherwise, follow the instruction below to download builds.
 
-1. Open [Actions][Actions] tab.
-2. You can see a list of workflows. Each **Build** workflow contains builds attached you can download and use. Workflows executed against `master` branch are more stable; workflows executed against other branches are often experimental. Select the target workflow to download attached builds; if you doubt, you can choose the latest workflow from [this list][BuildMasterOnly].
+1. Open the [Actions][Actions] tab.
+2. You can see a list of runs of each workflow. Each run of **Build** workflow contains builds attached you can download and use. Workflows executed against `master` branch are more stable; workflows executed against other branches are often experimental. Select the target workflow run to download attached builds; if you doubt, you can choose the latest entry from [this list][BuildMasterOnly].
 
-![Imgur](https://i.imgur.com/KXI5ChV.png)
+![Imgur](https://i.imgur.com/Jqkrx0T.png)
 
-3. Click on "Artifacts" link and download a build.
-
-![Imgur](https://i.imgur.com/3nHdrhb.png)
+3. Download an artifact built for a browser you use (Chrome or Firefox).
 
 4. Unpack the contents of downloaded zip file. The contents can be used to load an unpacked extension.
 
