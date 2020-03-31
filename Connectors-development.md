@@ -158,7 +158,11 @@ Connector.playButtonSelector = '.pause';
 
 ## Metadata filters
 
-The metadata filter is an object that changes song metadata using filter function. Some filter functions are already in `filter` module; you can create your own filter functions, though. Also, there are several filter objects available out-of-the-box, e.g. the one which removes unnecessary garbage from Youtube video titles. You can use these objects, as well as filter functions, in your own connectors.
+The extension uses metadata filters from the `metadata-filter` module. 
+
+A metadata filter is an object that changes song metadata using filter function. Some filter functions are already in `filter` module; you can create your own filter functions, though.
+
+Also, there are several filter objects available out-of-the-box, e.g. the one which removes unnecessary garbage from YouTube video titles. You can use these objects, as well as filter functions, in your own connectors.
 
 You can apply custom filter by using `Connector.applyFilter` function:
 ```js
@@ -171,7 +175,7 @@ const filter = new MetadataFilter({all: (text) => {
 Connector.applyFilter(filter);
 ```
 
-You can find documentation of this module in the `filter.js` file.
+You can find documentation of this module [here][filter].
 
 ## Utility functions
 
@@ -223,3 +227,4 @@ If you don't understand firstly have a look at the existing connectors ([`/conne
 [7]: https://github.com/david-sabata/web-scrobbler/blob/master/src/core/connectors.js
 
 [api-changes]: https://github.com/web-scrobbler/web-scrobbler/wiki/Connector-API-changes
+[filter]: https://github.com/web-scrobbler/metadata-filter#readme
