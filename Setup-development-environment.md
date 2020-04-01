@@ -12,7 +12,7 @@ Then, install dependencies; they can be installed in a following way:
 ```
 The minimal Node.js version is specified in the `.nvmrc` file. We recommend using either [nvm][3] or [fnm][4] which will make it easier for you to manage multiple node versions and switching versions between projects.
 
-## Build and packing the extension
+## Build and pack the extension
 
 Although the extension can be used as an unpacked one w/o any compilation process, it's recommended to build it to apply browser-specific changes. You can build the extension by a following way:
 ```sh
