@@ -1,6 +1,6 @@
 ## Introduction
 
-In case something goes wrong and the extension is not working as you expect it to do, you will be asked for some logs. 
+In case something goes wrong and the extension is not working as you expect it to do, you will be asked for some logs.
 
 First, you should reproduce an issue you're experiencing. **It's important to reproduce the issue before copying logs.**
 
@@ -66,7 +66,7 @@ Unable to bind ListenBrainz
 
 Sometimes there's something wrong with the code that communicates with the web service directly. To understard the problem we also need logs of web page. You can collect them by using the following HOWTO:
 
-1. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> when you're on the web page.
+1. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> when you're on the web page.
 2. Select "Console" tab.
 
 Copy all these logs and post them too.
