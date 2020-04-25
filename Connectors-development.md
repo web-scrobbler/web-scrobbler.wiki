@@ -18,7 +18,7 @@ Connector.artistTrackSelector = '#player div.rad-tracks > ul > li';
 Connector.playButtonSelector = '.jp-play';
 ```
 
-_see [`/connectors/radionomy.js`][1]_
+*See [`/connectors/radionomy.js`][1].*
 
 However the [base connector][2] extensible enough to allow for more advanced behavior such as:
 
@@ -56,6 +56,7 @@ Connector.getTrack = () => {
    // We cannot use selectors
    return $('#track').attr('data');
 };
+// Don't use them both in the connector.
 
 
 // Bad
@@ -108,6 +109,7 @@ Connector.getArtistTrack = () => {
     let artistTrack = $('.artist-track').attr('data');
     return Util.splitArtistTrack(artistTrack);
 };
+// Don't use them both in the connector.
 
 
 // Bad
@@ -150,6 +152,8 @@ Connector.playButtonSelector = '.play';
 // or
 Connector.playButtonSelector = '.pause';
 
+// Don't use them both in the connector.
+
 
 // Bad
 Connector.playButtonSelector = '.play';
@@ -159,7 +163,7 @@ Connector.playButtonSelector = '.pause';
 
 ## Metadata filters
 
-The extension uses metadata filters from the `metadata-filter` module. 
+The extension uses metadata filters from the `metadata-filter` module.
 
 A metadata filter is an object that changes song metadata using filter function. Some filter functions are already in `filter` module; you can create your own filter functions, though.
 
@@ -175,6 +179,9 @@ const filter = new MetadataFilter({all: (text) => {
 // Use this function to apply the filter to default one
 Connector.applyFilter(filter);
 ```
+
+You can use [this connector][filter-example] as an example of how to use
+MetadataFilter with custom functions.
 
 You can find documentation of this module [here][filter].
 
@@ -227,5 +234,6 @@ If you don't understand firstly have a look at the existing connectors ([`/conne
 [6]: https://github.com/david-sabata/web-scrobbler/blob/master/src/connectors/vk-dom-inject.js
 [7]: https://github.com/david-sabata/web-scrobbler/blob/master/src/core/connectors.js
 
+[filter-example]: https://github.com/david-sabata/web-scrobbler/blob/master/src/connectors/wfmu.js
 [api-changes]: https://github.com/web-scrobbler/web-scrobbler/wiki/Connector-API-changes
 [filter]: https://github.com/web-scrobbler/metadata-filter#readme
