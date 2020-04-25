@@ -95,11 +95,12 @@ Connector.getTrack = () => {
 }
 ```
 
-* Use `Connector.getArtistTrack` function if artist and track info are placed into the single element.
+* Use `Connector.artistTrackSelector` property or `Connector.getArtistTrack`
+function if artist and track info are placed into the single element.
 
 ```js
 // Good
-Connector.artistTrack = '.artist-track';
+Connector.artistTrackSelector = '.artist-track';
 // or
 Connector.getArtistTrack = () => {
     // This approach is used when artistTrack string
