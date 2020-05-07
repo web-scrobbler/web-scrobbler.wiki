@@ -22,9 +22,9 @@ Connector.playButtonSelector = '.jp-play';
 
 However the [base connector][2] extensible enough to allow for more advanced behavior such as:
 
-* Overwriting the default artist/track separators.
-* Adding observers to watch for when the player is loaded into the DOM.
-* Custom triggers for state changes.
+- Overwriting the default artist/track separators.
+- Adding observers to watch for when the player is loaded into the DOM.
+- Custom triggers for state changes.
 
 All connectors are listed in the [`core/connectors.js`][7] file. If you develop a new connector, you should add it to the list. Read the header in the `core/connectors.js` file for further information.
 
@@ -32,8 +32,8 @@ All connectors are listed in the [`core/connectors.js`][7] file. If you develop 
 
 Here is a collection of basic tips that help to implement connectors.
 
-* Don't trim result in getter functions. It's done in the core.
-* Don't use `|| null` check in getter functions. It's already done in the core.
+- Don't trim result in getter functions. It's done in the core.
+- Don't use `|| null` check in getter functions. It's already done in the core.
 
 ```js
 // Good
@@ -67,7 +67,7 @@ Connector.getTrack = () => {
 };
 ```
 
-* Combine selectors and `MetadataFilter` object to modify text.
+- Combine selectors and `MetadataFilter` object to modify text.
 
 ```js
 // Good
@@ -96,7 +96,7 @@ Connector.getTrack = () => {
 }
 ```
 
-* Use `Connector.artistTrackSelector` property or `Connector.getArtistTrack`
+- Use `Connector.artistTrackSelector` property or `Connector.getArtistTrack`
 function if artist and track info are placed into the single element.
 
 ```js
@@ -121,7 +121,7 @@ Connector.getTrack = () => {
 };
 ```
 
-* Use `Util.debugLog` function for debug messages in release version:
+- Use `Util.debugLog` function for debug messages in release version:
 ```js
 /*
  * Debug messages will be prefixed, and will be able to be filtered.
@@ -195,8 +195,8 @@ Connector API changes are listed in [this page][api-changes].
 
 ## Examples of good connectors
 
-* [`douban-artists.js`][4] — an example of how to configure selectors for multiple players.
-* [`vk.js`][5] + [`vk-dom-inject.js`][6] — use an injected script to get track info.
+- [`douban-artists.js`][4] — an example of how to configure selectors for multiple players.
+- [`vk.js`][5] + [`vk-dom-inject.js`][6] — use an injected script to get track info.
 
 ## How to name connector file
 
