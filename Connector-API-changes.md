@@ -1,3 +1,14 @@
+## v2.31.0
+
+jQuery usage is deprecated. The jQuery dependency will be removed in a next major version.
+
+Added new util functions:
+
+- `Util.getAttrFromSelectors` which returns an attribute value of an element matching a given selector.
+- `Util.hasElementClass` which checks if an element matching a given selector has a given class.
+
+These functions are supposed to be used in new connectors. New connectors should also use DOM API instead of jQuery.
+
 ## v2.26.0
 
 Added a new function to check if a current track is a podcast:
@@ -57,7 +68,7 @@ Improved Connector API to allow developers to write new connectors much easier:
 ```js
 // The text of first non-empty element will be used.
 Connector.artistSelector = [
-    '.artist', '[data="artist"]' 
+    '.artist', '[data="artist"]'
 ];
 ```
 

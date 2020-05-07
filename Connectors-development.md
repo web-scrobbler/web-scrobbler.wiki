@@ -28,6 +28,20 @@ However the [base connector][2] extensible enough to allow for more advanced beh
 
 All connectors are listed in the [`core/connectors.js`][7] file. If you develop a new connector, you should add it to the list. Read the header in the `core/connectors.js` file for further information.
 
+## jQuery removal
+
+The jQuery usage is deprecated; jQuery dependency will be removed in a next major release. Use either util functions provided by the `Util` module, or DOM API.
+
+```js
+$(selector).text() -> Util.getTextFromSelectors(selector)
+
+$(selector).attr(attr) -> Util.getAttrFromSelectors(selector, attr)
+
+$(selector).hasClass(cls) -> Util.hasElementClass(selector, cls)
+```
+
+New implementations should not use jQuery functions.
+
 ## Tips and recommendations
 
 Here is a collection of basic tips that help to implement connectors.
