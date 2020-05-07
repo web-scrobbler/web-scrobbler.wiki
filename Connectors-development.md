@@ -52,23 +52,23 @@ Here is a collection of basic tips that help to implement connectors.
 ```js
 // Good
 Connector.getArtist = () => {
-    return $('.artist').attr('data');
+    return Util.getAttrFromSelectors('.artist', 'data');
 };
 
 
 // Bad
 Connector.getArtist = () => {
-    return $('.artist').attr('data') || null;
+    return Util.getAttrFromSelectors('.artist', 'data') || null;
 };
 ```
 * Prefer selectors to getter functions.
 ```js
 // Good
-Connector.trackSelector = '#track';
+Connector.trackSelector = '.track';
 // or
 Connector.getTrack = () => {
    // We cannot use selectors
-   return $('#track').attr('data');
+   return Util.getAttrFromSelectors('.track', 'data');
 };
 // Don't use them both in the connector.
 
@@ -77,7 +77,7 @@ Connector.getTrack = () => {
 Connector.getTrack = () => {
    // This is default implementation of BaseConnector function
    // and it is redundant
-   return $('#track').text();
+   return Util.getTextFromSelectors('#track');
 };
 ```
 
@@ -93,20 +93,16 @@ Connector.trackSelector = '.track';
 Connector.applyFilter(filter);
 
 function cleanupTrack(text) {
-    // A lot of cleanup code
-    // This code is called if track title is changed
-    // ...
-    return text;
+    // This code is called once if track title is changed
+    return text.replace('a', 'b');
 }
 
 
 // Bad
 Connector.getTrack = () => {
-    let text = $('.track').text();
-    // A lot of cleanup code
+    let text = Util.getTextFromSelectors('.track');
     // This code is called on every DOM change
-    // ...
-    return text;
+    return text.replace('a', 'b');
 }
 ```
 
@@ -120,7 +116,7 @@ Connector.artistTrackSelector = '.artist-track';
 Connector.getArtistTrack = () => {
     // This approach is used when artistTrack string
     // can't be obtained via `jQuery.text` function
-    let artistTrack = $('.artist-track').attr('data');
+    let artistTrack = Util.getAttrFromSelectors('.artist-track', 'data');
     return Util.splitArtistTrack(artistTrack);
 };
 // Don't use them both in the connector.
@@ -128,10 +124,12 @@ Connector.getArtistTrack = () => {
 
 // Bad
 Connector.getArtist = () => {
-    return $('.artist-track').text().split('-')[0];
+    const artistTrack = Util.getTextFromSelectors('.artist-track');
+    return artistTrack && artistTrack.split('-')[0];
 };
 Connector.getTrack = () => {
-    return $('.artist-track').text().split('-')[1];
+    const artistTrack = Util.getTextFromSelectors('.artist-track');
+    return artistTrack && artistTrack.split('-')[1];
 };
 ```
 
@@ -139,14 +137,17 @@ Connector.getTrack = () => {
 ```js
 /*
  * Debug messages will be prefixed, and will be able to be filtered.
- * Feel free to use console.log for debugging.
+ * Feel free to use console.log for debugging, but don't include it
+ * in production.
  */
 function initConnector() {
     if (isMainPlayer()) {
         Util.debugLog('Use main player');
+
         initPropsFormMainPlayer();
     } else if (isAlbumPlayer()) {
         Util.debugLog('Use main player');
+
         initPropsFormAlbumPlayer();
     } else {
         Util.debugLog('Found no player!', 'warn');
@@ -165,8 +166,6 @@ function initConnector() {
 Connector.playButtonSelector = '.play';
 // or
 Connector.playButtonSelector = '.pause';
-
-// Don't use them both in the connector.
 
 
 // Bad
