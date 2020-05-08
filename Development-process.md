@@ -16,7 +16,7 @@ This is the default way deploys should be carried out.
 
 Ensure that you are on the latest `master` (or patch) branch.
 
-Then run: 
+Then run:
 
 ```sh
 > npx grunt release:<type>
@@ -40,7 +40,7 @@ This method is not recommended to use.
 > npx grunt publish:chrome
 > npx grunt publish:firefox
 # (optional step, could be done manually)
-> npx grunt github_release
+> npx grunt publish_github_drafts
 ```
 Note that you must have environment variables set up in the `.env` file.
 
