@@ -114,9 +114,9 @@ function if artist and track info are placed into the single element.
 Connector.artistTrackSelector = '.artist-track';
 // or
 Connector.getArtistTrack = () => {
-    // This approach is used when artistTrack string
-    // can't be obtained via `jQuery.text` function
+    // We cannot use selectors
     let artistTrack = Util.getAttrFromSelectors('.artist-track', 'data');
+    // Use `splitArtistTrack` to split ArtistTrack strings
     return Util.splitArtistTrack(artistTrack);
 };
 // Don't use them both in the connector.
