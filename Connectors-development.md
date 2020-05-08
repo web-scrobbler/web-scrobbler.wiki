@@ -100,7 +100,7 @@ function cleanupTrack(text) {
 
 // Bad
 Connector.getTrack = () => {
-    let text = Util.getTextFromSelectors('.track');
+    const text = Util.getTextFromSelectors('.track');
     // This code is called on every DOM change
     return text.replace('a', 'b');
 }
@@ -115,7 +115,7 @@ Connector.artistTrackSelector = '.artist-track';
 // or
 Connector.getArtistTrack = () => {
     // We cannot use selectors
-    let artistTrack = Util.getAttrFromSelectors('.artist-track', 'data');
+    const artistTrack = Util.getAttrFromSelectors('.artist-track', 'data');
     // Use `splitArtistTrack` to split ArtistTrack strings
     return Util.splitArtistTrack(artistTrack);
 };
