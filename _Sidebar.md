@@ -1,9 +1,13 @@
-### Usage
+### Installation
 
-- [Custom URL patterns][CustomPatterns]
 - [How to get builds][GetBuilds]
 - [Install as temporary add-on][TempAddon]
 - [Install as unpacked extension][UnpackedExt]
+
+### Usage
+
+- [Custom URL patterns][CustomPatterns]
+- [Privacy policy][PrivacyPolicy]
 
 ### Development
 
@@ -13,10 +17,6 @@
 - [Debug the extension][Debug]
 - [Translate the extension][Translate]
 - [Development process][DevProcess]
-
-### Other
-
-- [Privacy policy][PrivacyPolicy]
 
 [ApiChanges]: https://github.com/web-scrobbler/web-scrobbler/wiki/Connector-API-changes
 [ConnectorsDev]: https://github.com/david-sabata/web-scrobbler/wiki/Connectors-development
