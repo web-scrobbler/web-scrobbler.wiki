@@ -22,9 +22,9 @@ Connector.playButtonSelector = '.jp-play';
 
 However the [base connector][2] extensible enough to allow for more advanced behavior such as:
 
-- Overwriting the default artist/track separators.
-- Adding observers to watch for when the player is loaded into the DOM.
-- Custom triggers for state changes.
+- Overwriting default metadata getters.
+- Applying custom filters to modify track info.
+- Using custom triggers for state changes.
 
 All connectors are listed in the [`core/connectors.js`][7] file. If you develop a new connector, you should add it to the list. Read the header in the `core/connectors.js` file for further information.
 
