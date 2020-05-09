@@ -11,12 +11,12 @@
 
 ### Development
 
-- [Setup development environment][SetupDev]
-- [Connectors development][ConnectorsDev]
 - [Connector API changes][ApiChanges]
+- [Connectors development][ConnectorsDev]
 - [Debug the extension][Debug]
-- [Translate the extension][Translate]
 - [Development process][DevProcess]
+- [Setup development environment][SetupDev]
+- [Translate the extension][Translate]
 
 [ApiChanges]: https://github.com/web-scrobbler/web-scrobbler/wiki/Connector-API-changes
 [ConnectorsDev]: https://github.com/david-sabata/web-scrobbler/wiki/Connectors-development
