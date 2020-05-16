@@ -1,3 +1,7 @@
+## v2.32.0
+
+Added a new util function `Util.isElementVisible` which checks if an element matching a given selector is visible.
+
 ## v2.31.0
 
 jQuery usage is deprecated. The jQuery dependency will be removed in a next major version.

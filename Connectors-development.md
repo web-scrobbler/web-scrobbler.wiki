@@ -38,6 +38,8 @@ $(selector).text() -> Util.getTextFromSelectors(selector)
 $(selector).attr(attr) -> Util.getAttrFromSelectors(selector, attr)
 
 $(selector).hasClass(cls) -> Util.hasElementClass(selector, cls)
+
+$(selector).is(':visible') -> Util.isElementVisible(selector)
 ```
 
 New implementations should not use jQuery functions.
