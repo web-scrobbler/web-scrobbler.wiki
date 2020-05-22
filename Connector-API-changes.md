@@ -6,12 +6,18 @@ Added a new util function `Util.isElementVisible` which checks if an element mat
 
 jQuery usage is deprecated. The jQuery dependency will be removed in a next major version.
 
+Added support for MediaSession API. This support can be enabled by calling `Connector.useMediaSessionApi` function.
+
 Added new util functions:
 
 - `Util.getAttrFromSelectors` which returns an attribute value of an element matching a given selector.
 - `Util.hasElementClass` which checks if an element matching a given selector has a given class.
 
 These functions are supposed to be used in new connectors. New connectors should also use DOM API instead of jQuery.
+
+## v2.27.0
+
+Added a new `Util.getSecondsFromSelectors` function to extract seconds from an element matching a given selector.
 
 ## v2.26.0
 
@@ -130,3 +136,47 @@ Changed configuring of custom metadata filters:
 Extended Connector API. Added two new functions:
 - `Connector.injectScript`, which allows to inject a custom script into a page and setup event listener.
 - `Connector.onScriptEvent`, which is called when the custom script sends an event. This function is supposed to be overriden.
+
+## v1.66.0
+
+Added a `Connector.onReady` function. This function is called when a conector is injected and is ready to listen website changes.
+
+Added a `Connector.isTrackArtDefault` function.
+
+Renamed the `Connector.trackArtImageSelector` property to `Connector.trackArtSelector`.
+
+## v1.64.0
+
+Added a `Connector.isScrobblingAllowed` function. This function is similar to the `Connector.isStateChangeAllowed` one,
+but it also resets the connector state to prevent scrobbling a now playng song.
+
+Removed `underscore` dependency.
+
+## v1.63.0
+
+Added an ability to define time info. This could be useful for websites which provide time info in a single element.
+This is possible by using a `Connector.getTimeInfo` function and a `Connector.timeInfoSelector` property.
+
+Allowed connectors to reset the connector state via a `Connector.resetState` function.
+
+Moved all helper functions to a new `Util` module.
+
+## v1.60
+
+Added initial support for custom metadata filters. You can create a new filter using `MetadataFilter` constructor.
+
+Added a `Connector.filter` property to apply custom filters.
+
+Added a `Connector.splitArtistTrack` function to split a given string to an ArtistTrack object.
+
+## v1.49
+
+Added a `Connector.isStateChangeAllowed` function to ignore certain connector states.
+
+## v1.48
+
+Added support for track arts via a `Connector.trackArtImageSelector` property or a `Connector.getTrackArt` function.
+
+## v1.44
+
+Added initial support for v2 connectors via a `Connector` object.
