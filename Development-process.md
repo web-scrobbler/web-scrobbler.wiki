@@ -21,9 +21,11 @@ Then run:
 ```sh
 > npx grunt release:<type>
 ```
+
 where `<type>` is any input valid for [grunt-bump][grunt-bump] normally `major`, `minor`, or `patch`.
 
 This command will do the following actions:
+
 1. Update the extension version in the manifest file.
 2. Commit changes, create a new tag for the new version.
 3. Push the commit and the tag to upstream.
@@ -35,6 +37,7 @@ The list of supported websites on the extension [website][website] is updated au
 ### Manual release
 
 This method is not recommended to use.
+
 ```sh
 > npx grunt release:<type>
 > npx grunt publish:chrome
@@ -42,6 +45,7 @@ This method is not recommended to use.
 # (optional step, could be done manually)
 > npx grunt publish_github_drafts
 ```
+
 Note that you must have environment variables set up in the `.env` file.
 
 The list of supported websites won't be updated. You should either run `resources` workflow manually, or push the changes on your own.

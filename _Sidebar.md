@@ -1,31 +1,31 @@
 ### Installation
 
-- [How to get builds][GetBuilds]
-- [Install as temporary add-on][TempAddon]
-- [Install as unpacked extension][UnpackedExt]
+- [How to get builds][get-builds]
+- [Install as temporary add-on][temp-addon]
+- [Install as unpacked extension][unpacked-ext]
 
 ### Usage
 
-- [Custom URL patterns][CustomPatterns]
-- [Privacy policy][PrivacyPolicy]
+- [Custom URL patterns][custom-patterns]
+- [Privacy policy][privacy-policy]
 
 ### Development
 
-- [Connector API changes][ApiChanges]
-- [Connectors development][ConnectorsDev]
-- [Debug the extension][Debug]
-- [Development process][DevProcess]
-- [Setup development environment][SetupDev]
-- [Translate the extension][Translate]
+- [Connector API changes][api-changes]
+- [Connectors development][connectors-dev]
+- [Debug the extension][debug]
+- [Development process][dev-process]
+- [Setup development environment][setup-dev]
+- [Translate the extension][translate]
 
-[ApiChanges]: https://github.com/web-scrobbler/web-scrobbler/wiki/Connector-API-changes
-[ConnectorsDev]: https://github.com/david-sabata/web-scrobbler/wiki/Connectors-development
-[CustomPatterns]: https://github.com/david-sabata/web-scrobbler/wiki/Custom-URL-patterns
-[Debug]: https://github.com/web-scrobbler/web-scrobbler/wiki/Debug-the-extension
-[DevProcess]: https://github.com/web-scrobbler/web-scrobbler/wiki/Development-process
-[GetBuilds]: https://github.com/web-scrobbler/web-scrobbler/wiki/How-to-get-builds
-[PrivacyPolicy]: https://github.com/web-scrobbler/web-scrobbler/blob/master/src/_locales/en/privacy.md
-[SetupDev]: https://github.com/david-sabata/web-scrobbler/wiki/Setup-development-environment
-[TempAddon]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-a-temporary-add-on
-[Translate]: https://github.com/web-scrobbler/web-scrobbler/wiki/Translate-the-extension
-[UnpackedExt]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-an-unpacked-extension
+[api-changes]: https://github.com/web-scrobbler/web-scrobbler/wiki/Connector-API-changes
+[connectors-dev]: https://github.com/david-sabata/web-scrobbler/wiki/Connectors-development
+[custom-patterns]: https://github.com/david-sabata/web-scrobbler/wiki/Custom-URL-patterns
+[debug]: https://github.com/web-scrobbler/web-scrobbler/wiki/Debug-the-extension
+[dev-process]: https://github.com/web-scrobbler/web-scrobbler/wiki/Development-process
+[get-builds]: https://github.com/web-scrobbler/web-scrobbler/wiki/How-to-get-builds
+[privacy-policy]: https://github.com/web-scrobbler/web-scrobbler/blob/master/src/_locales/en/privacy.md
+[setup-dev]: https://github.com/david-sabata/web-scrobbler/wiki/Setup-development-environment
+[temp-addon]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-a-temporary-add-on
+[translate]: https://github.com/web-scrobbler/web-scrobbler/wiki/Translate-the-extension
+[unpacked-ext]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-an-unpacked-extension

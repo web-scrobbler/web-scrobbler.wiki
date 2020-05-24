@@ -1,20 +1,24 @@
 ## Setup environment
 
 Firstly, clone the project repository:
+
 ```sh
 > git clone https://github.com/web-scrobbler/web-scrobbler.git
 > cd web-scrobbler
 ```
 
 Then, install dependencies; they can be installed in a following way:
+
 ```sh
 > npm install
 ```
+
 The minimal Node.js version is specified in the `.nvmrc` file. We recommend using either [nvm][3] or [fnm][4] which will make it easier for you to manage multiple node versions and switching versions between projects.
 
 ## Build and pack the extension
 
 Although the extension can be used as an unpacked one w/o any compilation process, it's recommended to build it to apply browser-specific changes. You can build the extension by a following way:
+
 ```sh
 > npx grunt build:firefox
 # or
@@ -24,18 +28,23 @@ Although the extension can be used as an unpacked one w/o any compilation proces
 The built extension is located in `build` directory. You can install the extension from this directory using [this (Chrome)][1] or [this (Firefox)][2] guides.
 
 If you want to pack the extension in a zipball, you can use these commands:
+
 ```sh
 > npx grunt dist:firefox
 or
 > npx grunt dist:chrome
 ```
+
 The target file is located in the root directory of the project.
 
 Use `clean` command to remove `build` directory:
+
 ```sh
 > npx grunt clean:build
 ```
+
 or to remove the packed extension:
+
 ```sh
 > npx grunt clean:dist
 ```
@@ -43,6 +52,7 @@ or to remove the packed extension:
 ## Test changes before push
 
 Just run these commands in the terminal:
+
 ```sh
 > npx grunt lint
 > npx grunt test

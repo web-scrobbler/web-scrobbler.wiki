@@ -4,7 +4,7 @@ An installed extension will work while Firefox is opened. Once you close the bro
 
 ## Download the extension
 
-Follow [these instructions][GetBuilds] to get extension builds.
+Follow [these instructions][get-builds] to get extension builds.
 
 ## Install the extension
 
@@ -19,4 +19,4 @@ Follow these steps to install the extension as a temporary add-on:
 
 ![Imgur](https://i.imgur.com/wAdOuZH.png)
 
-[GetBuilds]: https://github.com/web-scrobbler/web-scrobbler/wiki/How-to-get-builds
+[get-builds]: https://github.com/web-scrobbler/web-scrobbler/wiki/How-to-get-builds

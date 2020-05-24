@@ -4,7 +4,7 @@ Extensions installed as unpacked aren't updated automatically. To update the ext
 
 ## Download the extension
 
-Follow [these instructions][GetBuilds] to get extension builds.
+Follow [these instructions][get-builds] to get extension builds.
 
 ## Install the extension
 
@@ -16,4 +16,4 @@ Here is a short guide how to install an unpacked extension on Google Chrome or C
 
 2. Click on the "Load unpacked" button and select the directory where the built extension is placed.
 
-[GetBuilds]: https://github.com/web-scrobbler/web-scrobbler/wiki/How-to-get-builds
+[get-builds]: https://github.com/web-scrobbler/web-scrobbler/wiki/How-to-get-builds

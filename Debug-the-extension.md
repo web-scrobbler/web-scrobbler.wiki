@@ -5,6 +5,7 @@ In case something goes wrong and the extension is not working as you expect it t
 First, you should reproduce an issue you're experiencing. **It's important to reproduce the issue before copying logs.**
 
 The basic actions to get proper logs:
+
 1. **Close the browser and launch it again.**
 2. Reproduce the issue.
 3. Get debug logs and post them.
@@ -12,18 +13,16 @@ The basic actions to get proper logs:
 **Make sure not to open other (non-related to the issue) tabs to avoid adding unnecessary information in logs.**
 
 **Note**: please do not paste logs in GitHub comment body directly; use a pastebin service instead (e.g. [this one][pastebin]). As an option, you can use `details` tag to make collapsible code block:
+
 ````html
 <details>
   <summary>Debug log</summary>
-  Here is the content of debug log:
-
-  ```
-  Paste debug log here.
-  ```
+  Here is the content of debug log: ``` Paste debug log here. ```
 </details>
 ````
 
 ### Example of collapsible debug log
+
 <details>
   <summary>Debug log</summary>
   Here is the content of debug log:
@@ -36,6 +35,7 @@ Bind Last.fm scrobbler
 Unable to bind Libre.fm
 Unable to bind ListenBrainz
 ```
+
 </details>
 
 ## Logs of background scripts
@@ -74,6 +74,7 @@ Copy all these logs and post them too.
 ## Logs of the options page
 
 If you can't authenticate via the "Sign in" link in the options page, or have issues with the extension options, please provide the options page logs:
+
 1. Open the options page.
 2. Expand "Accounts" section, sign out and sign in to your account(s).
 3. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> combination.
