@@ -2,6 +2,8 @@
 
 Added a new util function `Util.isElementVisible` which checks if an element matching a given selector is visible.
 
+Added a `Util.splitArtistAlbum` function which splits an "Artist - Album" string to an object containing artist and album names.
+
 ## v2.31.0
 
 jQuery usage is deprecated. The jQuery dependency will be removed in a next major version.
