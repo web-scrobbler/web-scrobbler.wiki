@@ -30,9 +30,9 @@ Demo credentials for Last.fm are available upon request. Alternatively, you can 
 
 4. _(Optional)_ See scrobbled tracks on Last.fm
 
-    1. Go on the [demo account Last.fm page][last-fm-demo-profile].
+    1. Go on the [demo account Last.fm page][lastfm-demo-profile].
     2. While the song is playing, it should appear as "Scrobbling now".
     3. After the song has played, it should appear in the track history, with a time.
 
-[last-fm-sign-up]: https://www.last.fm/join
-[last-fm-demo-profile]: https://www.last.fm/user/WebScrobblerDmo
+[lastfm-sign-up]: https://www.last.fm/join
+[lastfm-demo-profile]: https://www.last.fm/user/WebScrobblerDmo
