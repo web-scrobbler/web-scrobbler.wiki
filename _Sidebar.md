@@ -7,6 +7,7 @@
 ### Usage
 
 - [Custom URL patterns][custom-patterns]
+- [Notes for certification][notes-for-certification]
 - [Privacy policy][privacy-policy]
 
 ### Development
@@ -24,6 +25,7 @@
 [debug]: https://github.com/web-scrobbler/web-scrobbler/wiki/Debug-the-extension
 [dev-process]: https://github.com/web-scrobbler/web-scrobbler/wiki/Development-process
 [get-builds]: https://github.com/web-scrobbler/web-scrobbler/wiki/How-to-get-builds
+[notes-for-certification]: https://github.com/web-scrobbler/web-scrobbler/wiki/Notes-for-certification
 [privacy-policy]: https://github.com/web-scrobbler/web-scrobbler/blob/master/src/_locales/en/privacy.md
 [setup-dev]: https://github.com/david-sabata/web-scrobbler/wiki/Setup-development-environment
 [temp-addon]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-a-temporary-add-on
