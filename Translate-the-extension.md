@@ -2,7 +2,7 @@
 
 We use [Transifex][transifex] to maintain translations of this project. If you are not familiar with this service, you can read [Transifex Documentation][transifex-docs] to get started.
 
-## Add new translation
+## Add or update translations
 
 Here are steps to translate the extension to a specific language.
 
