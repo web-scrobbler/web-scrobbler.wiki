@@ -16,7 +16,7 @@ If you have an issue related to UI (e.g. you can't sign in to a scrobbling servi
 
 If you have an issue related to a specific website, please read the [Logs of content scripts](#logs-of-content-scripts) section.
 
-In all cases please provide logs of the background script. Follow the [Logs of the background script](#logs-of-background-scripts) section for details.
+In all cases please provide logs of the background script. Follow the [Logs of the background script](#logs-of-the-background-script) section for details.
 
 ## Providing debug logs
 
