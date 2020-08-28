@@ -12,7 +12,15 @@ The basic actions to get proper logs:
 
 **Make sure not to open other (non-related to the issue) tabs to avoid adding unnecessary information in logs.**
 
-**Note**: please do not paste logs in GitHub comment body directly; use a pastebin service instead (e.g. [this one][pastebin]). As an option, you can use `details` tag to make collapsible code block:
+If you have an issue related to UI (e.g. you can't sign in to a scrobbling service), check the [Logs of the options page](#logs-of-the-options-page) section.
+
+If you have an issue related to a specific website, please read the [Logs of content scripts](#logs-of-content-scripts) section.
+
+In all cases please provide logs of the background script. Follow the [Logs of the background script](#logs-of-background-scripts) section for details.
+
+## Providing debug logs
+
+Please do not paste logs in a GitHub comment body directly; use a pastebin service instead (e.g. [this one][pastebin]). As an option, you can use `details` tag to make collapsible code block:
 
 ````html
 <details>
@@ -36,12 +44,6 @@ Unable to bind Libre.fm
 Unable to bind ListenBrainz
 ```
 </details>
-
-If you have an issue related to UI (e.g. you can't sign in to a scrobbling service), check the [Logs of the options page](#logs-of-the-options-page) section.
-
-If you have an issue related to a specific website, please read the [Logs of content scripts](#logs-of-content-scripts) section.
-
-In all cases please provide logs of the background script. Follow the [Logs of the background script](#logs-of-background-scripts) section for details.
 
 ## Logs of the background script
 
