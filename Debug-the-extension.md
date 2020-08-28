@@ -35,10 +35,15 @@ Bind Last.fm scrobbler
 Unable to bind Libre.fm
 Unable to bind ListenBrainz
 ```
-
 </details>
 
-## Logs of background scripts
+If you have an issue related to UI (e.g. you can't sign in to a scrobbling service), check the [Logs of the options page](#logs-of-the-options-page) section.
+
+If you have an issue related to a specific website, please read the [Logs of content scripts](#logs-of-content-scripts) section.
+
+In all cases please provide logs of the background script. Follow the [Logs of the background script](#logs-of-background-scripts) section for details.
+
+## Logs of the background script
 
 ### How to get logs on Chrome
 
