@@ -15,7 +15,7 @@ Demo credentials for Last.fm are available upon request. Alternatively, you can 
     2. Click on the "Accounts" collapsed card to expand it.
     3. Sign-in to the Last.fm scrobbling services.
         - In this demo, we'll use "Last.fm" with the provided credentials. The extension works in the same way with other scrobbling providers.
-    4. When redirected to the Last.Fm Login page, enter the following test credentials and click "Let me in"
+    4. When redirected to the Last.fm Login page, enter the following test credentials and click "Let me in"
         - Account: WebScrobblerDmo
         - Password: ******************
     5. If redirect to a "Connect Application" page on Last.fm, allow the extension to work by clicking "Yes, allow access".
