@@ -8,11 +8,9 @@ This draft will be released automatically if a tag with the same name is pushed 
 
 ## Releases
 
-Publishing is done automatically via GitHub Actions on tag create, however there is still a way to do this process manually.
+Publishing is done automatically via GitHub Actions on tag create.
 
-### GitHub Actions
-
-This is the default way deploys should be carried out.
+### Publishing major and minor releases
 
 Ensure that you are on the latest `master` (or patch) branch.
 
@@ -34,23 +32,7 @@ After the new tag is pushed to upstream, the new version of the extension is pub
 
 The list of supported websites on the extension [website][website] is updated automatically on every release.
 
-### Manual release
-
-This method is not recommended to use.
-
-```sh
-> npx grunt release:<type>
-> npx grunt publish:chrome
-> npx grunt publish:firefox
-# (optional step, could be done manually)
-> npx grunt publish_github_drafts
-```
-
-Note that you must have environment variables set up in the `.env` file.
-
-The list of supported websites won't be updated. You should either run `resources` workflow manually, or push the changes on your own.
-
-### Patch releases
+### Publishing patch releases
 
 Generally, patch releases should contains bugfixes only. As an exception, they could contain a new connector for a popular website.
 
