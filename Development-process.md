@@ -41,4 +41,4 @@ It's **strongly recommended** to use separate branches to publish patch updates.
 If you want to use a commit from `master` in patch version, you can cherry-pick it using `git cherry-pick %commit%` when you're on patch branch.
 
 [grunt-bump]: https://github.com/vojtajina/grunt-bump
-[website]: https://web-scrobbler.github.io/
+[website]: https://web-scrobbler.com
