@@ -223,6 +223,18 @@ Connector API changes are listed in [this page][api-changes].
 
 Feel free to name the connector in another way, if current rules dont't fit or reduce readability.
 
+## How to set a label for a connector
+
+Labels are displayed in the extension settings where you can toggle connectors.
+
+In almost all cases you should use the label displayed on the website. Some websites use stylized labels (e.g. uppercase), you should also follow this style.
+
+For example:
+- the proper label for [app.idagio.com](https://app.idagio.com/) is `IDAGIO`, but not `Idagio`
+- the proper label for [sndtst.com](https://sndtst.com/) is `Sound Test`, but not `sndtst`
+
+In case when a music service uses different names/name styling on different media resources (website, Twitter, etc.), it should be discussed individually.
+
 ## How to assign ID for a website
 
 Usually, the `id` property equals both the connector filename and the second-level domain of the website.
