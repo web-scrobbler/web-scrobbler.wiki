@@ -187,7 +187,7 @@ Also, there are several filter objects available out-of-the-box, e.g. the one wh
 You can apply custom filter by using `Connector.applyFilter` function:
 ```js
 // A filter that converts song info to upper case
-const filter = new MetadataFilter({all: (text) => {
+const filter = MetadataFilter.createFilter({all: (text) => {
     return text.toUpperCase();
 }});
 
