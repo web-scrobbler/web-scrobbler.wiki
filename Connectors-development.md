@@ -87,7 +87,7 @@ Connector.getTrack = () => {
 
 ```js
 // Good
-const filter = new MetadataFilter({
+const filter = MetadataFilter.createFilter({
     track: cleanupTrack
 });
 
