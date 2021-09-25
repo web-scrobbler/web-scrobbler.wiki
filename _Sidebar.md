@@ -18,6 +18,7 @@
 - [Development process][dev-process]
 - [Setup development environment][setup-dev]
 - [Translate the extension][translate]
+- [Release process][release]
 
 [api-changes]: https://github.com/web-scrobbler/web-scrobbler/wiki/Connector-API-changes
 [connectors-dev]: https://github.com/david-sabata/web-scrobbler/wiki/Connectors-development
@@ -31,3 +32,4 @@
 [temp-addon]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-a-temporary-add-on
 [translate]: https://github.com/web-scrobbler/web-scrobbler/wiki/Translate-the-extension
 [unpacked-ext]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-an-unpacked-extension
+[release]: https://github.com/web-scrobbler/web-scrobbler/wiki/Release-process 
