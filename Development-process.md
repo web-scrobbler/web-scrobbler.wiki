@@ -2,7 +2,7 @@ This document describes the process in how the extension is developed.
 
 ## Release drafts
 
-Before publishing a new version of the extension, we make a release draft for this version, where we note changes. The draft name should be in a semver format. The idea is a release draft is reserved for a future release tag.
+Before publishing a new version of the extension, we make a release draft for this version, where we document changes. The draft name should be in a SemVer format. The idea is a release draft is reserved for a future release tag.
 
 This draft will be released automatically if a tag with the same name is pushed to the repository.
 
@@ -12,7 +12,7 @@ Publishing is done automatically via GitHub Actions on tag create.
 
 ### Publishing major and minor releases
 
-Ensure that you are on the latest `master` (or patch) branch.
+**Ensure that you are on the latest `master` (or patch) branch.**
 
 Then run:
 
@@ -34,7 +34,7 @@ The list of supported websites on the extension [website][website] is updated au
 
 ### Publishing patch releases
 
-Generally, patch releases should contains bugfixes only. As an exception, they could contain a new connector for a popular website.
+Generally, patch releases should contains bug-fixes only. As an exception, they could contain a new connector for a popular website.
 
 It's **strongly recommended** to use separate branches to publish patch updates. The format of the branch name follows a semver format; begins with `v` prefix and has `x` instead of patch number, e.g. `v2.12.x`.
 
