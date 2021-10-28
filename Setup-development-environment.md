@@ -60,6 +60,8 @@ Just run these commands in the terminal:
 
 Make sure these commands exit w/o errors before pushing the code. Otherwise, please fix all issues and run this command again. Note that ESLint is able to fix almost all issues related to JavaScript code.
 
+**Note:** The `lint` command may change the source code so make sure to stage any fixed changes.
+
 [1]: https://github.com/david-sabata/web-scrobbler/wiki/Install-an-unpacked-extension
 [2]: https://github.com/david-sabata/web-scrobbler/wiki/Install-a-temporary-add-on
 [3]: https://github.com/nvm-sh/nvm
