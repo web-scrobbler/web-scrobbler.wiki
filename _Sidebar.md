@@ -31,5 +31,5 @@
 [setup-dev]: https://github.com/david-sabata/web-scrobbler/wiki/Setup-development-environment
 [temp-addon]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-a-temporary-add-on
 [translate]: https://github.com/web-scrobbler/web-scrobbler/wiki/Translate-the-extension
-[pull-requests: https://github.com/web-scrobbler/web-scrobbler/wiki/Pull-Requests
+[pull-requests]: https://github.com/web-scrobbler/web-scrobbler/wiki/Pull-Requests
 [unpacked-ext]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-an-unpacked-extension
