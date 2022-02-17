@@ -21,14 +21,14 @@
 - [Dev/Release process][dev-process]
 
 [api-changes]: https://github.com/web-scrobbler/web-scrobbler/wiki/Connector-API-changes
-[connectors-dev]: https://github.com/david-sabata/web-scrobbler/wiki/Connectors-development
-[custom-patterns]: https://github.com/david-sabata/web-scrobbler/wiki/Custom-URL-patterns
+[connectors-dev]: https://github.com/web-scrobbler/web-scrobbler/wiki/Connectors-development
+[custom-patterns]: https://github.com/web-scrobbler/web-scrobbler/wiki/Custom-URL-patterns
 [debug]: https://github.com/web-scrobbler/web-scrobbler/wiki/Debug-the-extension
 [dev-process]: https://github.com/web-scrobbler/web-scrobbler/wiki/Development-process
 [get-builds]: https://github.com/web-scrobbler/web-scrobbler/wiki/How-to-get-builds
 [notes-for-certification]: https://github.com/web-scrobbler/web-scrobbler/wiki/Notes-for-certification
 [privacy-policy]: https://github.com/web-scrobbler/web-scrobbler/blob/master/src/_locales/en/privacy.md
-[setup-dev]: https://github.com/david-sabata/web-scrobbler/wiki/Setup-development-environment
+[setup-dev]: https://github.com/web-scrobbler/web-scrobbler/wiki/Setup-development-environment
 [temp-addon]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-a-temporary-add-on
 [translate]: https://github.com/web-scrobbler/web-scrobbler/wiki/Translate-the-extension
 [pull-requests]: https://github.com/web-scrobbler/web-scrobbler/wiki/Pull-Requests
