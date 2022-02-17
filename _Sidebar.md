@@ -15,10 +15,10 @@
 - [Connector API changes][api-changes]
 - [Connectors development][connectors-dev]
 - [Debug the extension][debug]
-- [Dev/Release process][dev-process]
 - [Setup development environment][setup-dev]
 - [Translate the extension][translate]
 - [Pull requests][pull-requests]
+- [Dev/Release process][dev-process]
 
 [api-changes]: https://github.com/web-scrobbler/web-scrobbler/wiki/Connector-API-changes
 [connectors-dev]: https://github.com/david-sabata/web-scrobbler/wiki/Connectors-development
