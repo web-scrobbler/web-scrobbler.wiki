@@ -65,9 +65,9 @@ Unable to bind ListenBrainz
 
 ![Imgur](https://i.imgur.com/hPZ0g0W.png)
 
-3. Look for the "Web Scrobbler" entry, then click on "Debug" button.
+3. Look for the "Web Scrobbler" entry, then click on "Inspect" button.
 
-![Imgur](https://i.imgur.com/JI34Vg2.png)
+![image](https://user-images.githubusercontent.com/713525/157977090-0284e72d-747e-4993-b1dd-350c53f25b3d.png)
 
 ## Logs of content scripts
 
