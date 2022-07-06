@@ -13,6 +13,7 @@ Publishing is done automatically via GitHub Actions on tag create.
 ### Publishing major and minor releases
 
 **Ensure that you are on the latest `master` (or patch) branch.**
+
 **Ensure that you have remote set to `upstream` to web-scrobbler/web-scrobbler.**
 
 Then run:
