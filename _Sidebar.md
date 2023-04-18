@@ -9,6 +9,7 @@
 - [Custom URL patterns][custom-patterns]
 - [Notes for certification][notes-for-certification]
 - [Privacy policy][privacy-policy]
+- [Troubleshooting][troubleshooting]
 
 ### Development
 
@@ -33,3 +34,4 @@
 [translate]: https://github.com/web-scrobbler/web-scrobbler/wiki/Translate-the-extension
 [pull-requests]: https://github.com/web-scrobbler/web-scrobbler/wiki/Pull-Requests
 [unpacked-ext]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-an-unpacked-extension
+[troubleshooting]: https://github.com/web-scrobbler/web-scrobbler/wiki/Troubleshooting
