@@ -7,7 +7,7 @@ Builds are automatically uploaded as workflow artifacts on each push. If you are
 
 ![Imgur](https://i.imgur.com/Jqkrx0T.png)
 
-3. Download an artifact built for a browser you use (Chrome or Firefox).
+3. Download an artifact built for a browser you use (Chrome, Firefox, or Safari).
 
 4. Unpack the contents of downloaded zip file. The contents can be used to load an unpacked extension.
 
