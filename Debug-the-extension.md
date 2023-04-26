@@ -14,7 +14,7 @@ The basic actions to get proper logs:
 
 If you have an issue related to UI (e.g. you can't sign in to a scrobbling service), check the [Logs of the options page](#logs-of-the-options-page) section.
 
-If you have an issue related to a specific website, please read the [Logs of content scripts](#logs-of-content-scripts) section.
+Otherwise, please read the [Logs of content scripts](#logs-of-content-scripts) section.
 
 In all cases please provide logs of the background script. Follow the [Logs of the background script](#logs-of-the-background-script) section for details.
 
@@ -69,9 +69,17 @@ Unable to bind ListenBrainz
 
 ![image](https://user-images.githubusercontent.com/713525/157977090-0284e72d-747e-4993-b1dd-350c53f25b3d.png)
 
+### How to get logs on Safari
+
+1. Enable Developer menu (See the first step of [Install as unsigned extension][unsigned-ext] if you don't already have it enabled).
+2. Click Develop > Web Extension Background Pages > Web Scrobbler
+
+<img width="653" alt="image" src="https://user-images.githubusercontent.com/69117606/234544222-4ddd3303-db60-41fe-99c9-906e7c75edcb.png">
+
+
 ## Logs of content scripts
 
-Sometimes there's something wrong with the code that communicates with the web service directly. To understard the problem we also need logs of web page. You can collect them by using the following HOWTO:
+Sometimes there's something wrong with the code that communicates between the web service and last.fm. To understand the problem we also need logs of web page. You can collect them by using the following HOWTO:
 
 1. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> when you're on the web page.
 2. Select "Console" tab.
@@ -88,3 +96,4 @@ If you can't authenticate via the "Sign in" link in the options page, or have is
 4. Select "Console" tab and copy all logs.
 
 [pastebin]: https://pastebin.com/
+[unsigned-ext]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-as-unsigned-extension
