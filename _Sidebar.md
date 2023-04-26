@@ -3,6 +3,7 @@
 - [How to get builds][get-builds]
 - [Install as temporary add-on][temp-addon]
 - [Install as unpacked extension][unpacked-ext]
+- [Install as unsigned extension][unsigned-ext]
 
 ### Usage
 
