@@ -36,3 +36,4 @@
 [pull-requests]: https://github.com/web-scrobbler/web-scrobbler/wiki/Pull-Requests
 [unpacked-ext]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-an-unpacked-extension
 [troubleshooting]: https://github.com/web-scrobbler/web-scrobbler/wiki/Troubleshooting
+[unsigned-ext]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-as-unsigned-extension
