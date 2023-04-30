@@ -48,4 +48,4 @@ If you want to use a commit from `master` in patch version, you can cherry-pick 
 
 [website]: https://web-scrobbler.com
 [release-drafter]: https://github.com/release-drafter/release-drafter
-[release-gh-action: https://github.com/web-scrobbler/web-scrobbler/actions/workflows/release-extension.yml
+[release-gh-action]: https://github.com/web-scrobbler/web-scrobbler/actions/workflows/release-extension.yml
