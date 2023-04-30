@@ -12,9 +12,9 @@ This draft will be released automatically if a tag with the same name is pushed 
 
 Publishing is normally done via manual trigger of the [release extension GitHub Actions][release-gh-action].
 
-However it can still be done manually if needed. The steps below outline this.
+## Manual 
 
-### Publishing major and minor releases
+However it can still be done manually if needed. The steps below outline this:
 
 **Ensure that you are on the latest `master` (or patch) branch.**
 
