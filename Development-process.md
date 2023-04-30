@@ -32,9 +32,9 @@ This command will do the following actions:
 
 1. Update the extension version in the manifest file.
 2. Commit changes, create a new tag for the new version.
-3. Push the commit and the tag to upstream.
+3. Push the commit and the tag to origin.
 
-After the new tag is pushed to upstream, the new version of the extension is published on Chrome Web Store and Addons.Mozilla.org automatically, as well as the draft release of this version is published on GitHub.
+After the new tag is pushed to origin, the new version of the extension is published on Chrome Web Store and Addons.Mozilla.org automatically, as well as the draft release of this version is published on GitHub.
 
 The list of supported websites on the extension [website][website] is updated automatically on every release.
 
