@@ -4,11 +4,15 @@ This document describes the process in how the extension is developed.
 
 Before publishing a new version of the extension, we make a release draft for this version, where we document changes. The draft name should be in a SemVer format. The idea is a release draft is reserved for a future release tag.
 
+We leverage [release drafter][release-drafter] to automate this drafting based off our defined label mappings.
+
 This draft will be released automatically if a tag with the same name is pushed to the repository.
 
 ## Releases
 
-Publishing is done automatically via GitHub Actions on tag create.
+Publishing is normally done via manual trigger of the [release extension GitHub Actions][release-gh-action].
+
+However it can still be done manually if needed. The steps below outline this.
 
 ### Publishing major and minor releases
 
@@ -19,10 +23,10 @@ Publishing is done automatically via GitHub Actions on tag create.
 Then run:
 
 ```sh
-> npx grunt release:<type>
+> ./release-extension.sh <type>
 ```
 
-where `<type>` is any input valid for [grunt-bump][grunt-bump] normally `major`, `minor`, or `patch`.
+where `<type>` is any release type: e.g. `major`, `minor`, or `patch`.
 
 This command will do the following actions:
 
@@ -42,5 +46,6 @@ It's **strongly recommended** to use separate branches to publish patch updates.
 
 If you want to use a commit from `master` in patch version, you can cherry-pick it using `git cherry-pick %commit%` when you're on patch branch.
 
-[grunt-bump]: https://github.com/vojtajina/grunt-bump
 [website]: https://web-scrobbler.com
+[release-drafter]: https://github.com/release-drafter/release-drafter
+[release-gh-action: https://github.com/web-scrobbler/web-scrobbler/actions/workflows/release-extension.yml
