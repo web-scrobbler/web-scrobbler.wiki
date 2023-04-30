@@ -18,7 +18,7 @@ However it can still be done manually if needed. The steps below outline this:
 
 **Ensure that you are on the latest `master` (or patch) branch.**
 
-**Ensure that you have remote set to `upstream` to web-scrobbler/web-scrobbler.**
+**Ensure that you have remote set to `origin` to web-scrobbler/web-scrobbler.**
 
 Then run:
 
