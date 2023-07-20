@@ -80,7 +80,7 @@ Unable to bind ListenBrainz
 
 ## Logs of content scripts
 
-Sometimes there's something wrong with the code that communicates between the web service and last.fm. To understand the problem we also need logs of web page. You can collect them by using the following HOWTO:
+Sometimes there's something wrong with the code that communicates with the web service directly. To understand the problem we also need logs of web page. You can collect them by using the following HOWTO:
 
 1. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> when you're on the web page.
 2. Select "Console" tab.
