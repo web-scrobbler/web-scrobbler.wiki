@@ -7,8 +7,9 @@ First, you should reproduce an issue you're experiencing. **It's important to re
 The basic actions to get proper logs:
 
 1. **Close the browser and launch it again.**
-2. Reproduce the issue.
-3. Get debug logs and post them.
+2. If you have been asked to provide background script logs, open the background script console as described for your browser below.
+3. Reproduce the issue.
+4. Get debug logs and post them.
 
 **Make sure not to open other (non-related to the issue) tabs to avoid adding unnecessary information in logs.**
 
