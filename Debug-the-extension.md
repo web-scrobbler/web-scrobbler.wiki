@@ -7,7 +7,7 @@ First, you should reproduce an issue you're experiencing. **It's important to re
 The basic actions to get proper logs:
 
 1. **Close the browser and launch it again.**
-2. If you have been asked to provide background script logs, open the background script console as described for your browser below.
+2. If you have been asked to provide background script/service worker logs, open the background script/service worker console as described for your browser below. (This script will be called background script or service worker depending on which browser you use. They are the same thing.)
 3. Reproduce the issue.
 4. Get debug logs and post them.
 
@@ -51,9 +51,9 @@ Unable to bind ListenBrainz
 ### How to get logs on Chrome
 
 1. Open the "Extensions" page (chrome://extensions/) in the browser and turn on the "Developer mode".
-2. Look for "Web Scrobbler" and click on the "background page" link.
+2. Look for "Web Scrobbler" and click on the "service worker" or "service worker (inactive)" link.
 
-![Imgur](https://i.imgur.com/irRl5Ky.png)
+![image](https://github.com/web-scrobbler/web-scrobbler/assets/69117606/b81d6640-854d-48e3-9573-0dbeb428250d)
 
 3. Select the "Console" tab in the opened window. There are debug logs of the extension.
 
