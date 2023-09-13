@@ -84,6 +84,7 @@ Sometimes there's something wrong with the code that communicates with the web s
 
 1. Click "Enable debug logging" as follows:
 <img width="656" alt="Screenshot 2023-09-13 at 22 14 38" src="https://github.com/web-scrobbler/web-scrobbler/assets/69117606/ba261def-5e08-4099-8fc2-9a6dee5dcf20">
+
 2. **Refresh the website where the issue is occurring.**
 3. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> when you're on the web page.
 4. Select "Console" tab.
