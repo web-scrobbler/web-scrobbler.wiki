@@ -6,10 +6,13 @@ First, you should reproduce an issue you're experiencing. **It's important to re
 
 The basic actions to get proper logs:
 
-1. **Close the browser and launch it again.**
-2. If you have been asked to provide background script/service worker logs, open the background script/service worker console as described for your browser below. (This script will be called background script or service worker depending on which browser you use. They are the same thing.)
-3. Reproduce the issue.
-4. Get debug logs and post them.
+1. If you have been asked to provide content script logs, click "Enable debug logging" as follows:
+<img width="328" alt="Screenshot 2023-09-13 at 22 14 38" src="https://github.com/web-scrobbler/web-scrobbler/assets/69117606/ba261def-5e08-4099-8fc2-9a6dee5dcf20">
+
+2. **Close the browser and launch it again.**
+3. If you have been asked to provide background script/service worker logs, open the background script/service worker console as described for your browser below. (This script will be called background script or service worker depending on which browser you use. They are the same thing.)
+4. Reproduce the issue.
+5. Get debug logs and post them.
 
 **Make sure not to open other (non-related to the issue) tabs to avoid adding unnecessary information in logs.**
 
@@ -82,14 +85,8 @@ Unable to bind ListenBrainz
 
 Sometimes there's something wrong with the code that communicates with the web service directly. To understand the problem we also need logs of web page. You can collect them by using the following HOWTO:
 
-1. Restart the browser
-2. Click "Enable debug logging" as follows:
-<img width="656" alt="Screenshot 2023-09-13 at 22 14 38" src="https://github.com/web-scrobbler/web-scrobbler/assets/69117606/ba261def-5e08-4099-8fc2-9a6dee5dcf20">
-
-3. **Refresh the website where the issue is occurring.**
-4. Reproduce the issue.
-5. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> when you're on the web page.
-6. Select "Console" tab.
+1. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> when you're on the web page.
+2. Select "Console" tab.
 
 Copy all these logs and post them too.
 
