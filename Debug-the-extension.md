@@ -85,7 +85,7 @@ Unable to bind ListenBrainz
 
 Sometimes there's something wrong with the code that communicates with the web service directly. To understand the problem we also need logs of web page. You can collect them by using the following HOWTO:
 
-1. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> when you're on the web page.
+1. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> when you're on the web page. (<kbd>Cmd</kbd>+<kbd>Option</kbd>+<kbd>I</kbd> on macOS.)
 2. Select "Console" tab.
 
 Copy all these logs and post them too.
@@ -96,7 +96,7 @@ If you can't authenticate via the "Sign in" link in the options page, or have is
 
 1. Open the options page.
 2. Expand "Accounts" section, sign out and sign in to your account(s).
-3. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> combination.
+3. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> combination. (<kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> on macOS.)
 4. Select "Console" tab and copy all logs.
 
 [pastebin]: https://pastebin.com/
