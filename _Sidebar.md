@@ -21,6 +21,7 @@
 - [Translate the extension][translate]
 - [Pull requests][pull-requests]
 - [Dev/Release process][dev-process]
+- [Webhook API][webhook-api]
 
 [api-changes]: https://github.com/web-scrobbler/web-scrobbler/wiki/Connector-API-changes
 [connectors-dev]: https://github.com/web-scrobbler/web-scrobbler/wiki/Connectors-development
@@ -37,3 +38,4 @@
 [unpacked-ext]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-an-unpacked-extension
 [troubleshooting]: https://github.com/web-scrobbler/web-scrobbler/wiki/Troubleshooting
 [unsigned-ext]: https://github.com/web-scrobbler/web-scrobbler/wiki/Install-as-unsigned-extension
+[webhook-api]: https://github.com/web-scrobbler/web-scrobbler/wiki/Webhook-API
