@@ -23,7 +23,7 @@ Although the extension can be used as an unpacked one w/o any compilation proces
 > npm run build firefox
 # or
 > npm run build chrome
-# or (requires Xcode (xcrun and xcodebuild))
+# or (requires xcodebuild)
 > npm run build safari
 ```
 
