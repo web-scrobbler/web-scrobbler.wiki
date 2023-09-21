@@ -6,8 +6,8 @@ in the extension by default.
 
 1. Open the extension settings and expand `Options` section.
 2. Find the connector you want to add custom URL pattern to.
-3. Click on the gear icon near the connector label.
-4. Add URL patterns and apply changes.
+3. Click the connector label to expand the connector settings.
+4. Click "Add pattern" and enter the custom URL pattern.
 
 ## Format of URL pattern
 
