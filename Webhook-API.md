@@ -5,6 +5,7 @@ The requests look like this:
 ```ts
 {
   "eventName": string,
+  "time": number, // timestamp of when the request was sent in milliseconds, only available starting with v3.3.0
   "data": {
     "song": Song,
     "isLoved"?: boolean // only sent for "loved" event.
@@ -75,6 +76,8 @@ The song object mostly reflects the BaseSong type in the extension code, except 
 
 </details>
 
+The `time` timestamp can be used to verify that the most recently received request was also the most recently sent one, as requests are not necessarily guaranteed to arrive in the same order that they were sent.
+
 The types of `eventName` and when they are invoked are as follows:
 
 - `"nowplaying"`: invoked when the extension tries to send a now playing request to scrobblers.
@@ -82,3 +85,72 @@ The types of `eventName` and when they are invoked are as follows:
 - `"loved"`: invoked when the extension tries to send a request to toggle the love status to scrobblers.
 - `"paused"`: invoked when the `isPlaying` state is changed to `false`.
 - `"resumedplaying"`: invoked when the `isPlaying` state is changed to `true`.
+
+## Tips for using the song object
+
+In the song object:
+- The parsed object has data as parsed by the extension.
+- The processed object has data after processing, such as applying album matched from lastfm, applying edits, etc.
+- The noRegex object is not intended for use, but contains data prior to regex edits being applied.
+- The flags object contains various booleans. You probably mostly do not need to care about these as they are mostly for internal use.
+- The metadata object contains various useful data, some from the extension itself, some fetched from lastfm.
+
+Sometimes, the same metadata may appear in several objects, and it can be hard to know which to prioritize.
+Here is a list of some of the functions used in web scrobbler to decide which piece of metadata to use.
+
+```ts
+/**
+ * Get song artist.
+ *
+ * @returns Song artist
+ */
+getArtist(): string | null | undefined {
+	return this.processed.artist || this.parsed.artist;
+}
+
+/**
+ * Get song title.
+ *
+ * @returns Song title
+ */
+getTrack(): string | null | undefined {
+	return this.processed.track || this.parsed.track;
+}
+
+/**
+ * Get song album.
+ *
+ * @returns Song album
+ */
+getAlbum(): string | null | undefined {
+	return this.processed.album || this.parsed.album;
+}
+
+/**
+ * Return song's album artist (Optional)
+ * @returns Album artist
+ */
+getAlbumArtist(): string | null | undefined {
+	return this.processed.albumArtist || this.parsed.albumArtist;
+}
+
+/**
+ * Returns song's processed or parsed duration in seconds.
+ * Parsed duration (received from connector) is preferred.
+ *
+ * @returns Song duration
+ */
+getDuration(): number | null | undefined {
+	return this.parsed.duration || this.processed.duration;
+}
+
+/**
+ * Return the track art URL associated with the song.
+ * Parsed track art (received from connector) is preferred.
+ *
+ * @returns Track art URL
+ */
+getTrackArt(): string | null {
+	return this.parsed.trackArt || this.metadata.trackArtUrl || null;
+}
+````
