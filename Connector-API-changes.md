@@ -1,3 +1,89 @@
+## v3.3.0
+
+Added info box that is injected to DOM showing what's scrobbling
+
+Added `Connector.scrobbleInfoLocationSelector` which determines where the info box is injected. If none is specified, info box is not injected.
+
+Added `Connector.scrobbleInfoStyle` which determines the styling that is applied to the info box wrapper.
+
+Moved to a new and stricted ESLint configuration.
+
+Added `Util.getInfoBoxText`, which is for internal use.
+
+Added ［］ to the list of japanese brackets for youtube parsing and made the check lazy.
+
+Added Music Video to the list of ways to write MV/PV on japanese music videos.
+
+
+## v3.2.0
+
+`Util.debugLog` now only logs when an option is enabled by the user. As a result, `Util.debugLog` is no longer instant, and instead the function adds the log to a queue, that then checks a Promise before printing.
+
+## v3.0.11
+
+Fixed `Util.throttle`.
+
+Fixed edge case in `Util.extractImageUrlFromSelectors`.
+
+## v3.0.0
+
+Removed jQuery.
+
+Moved connectors and connector API to TypeScript.
+
+Upgraded @web-scrobbler/metadata-filter to version 3.0.1.
+
+## v2.76.0
+
+`Util.normalizeUrl` now supports root-relative URLs.
+
+## v2.63.0
+
+Added `Util.getOriginUrl` which gets origin URL from a DOM element, falling back to window location if it fails.
+
+## v2.50.0
+
+Added `Util.removeRecordSide` which removes leading track numbers.
+
+## v2.49.0
+
+Fixed `Util.getAttrFromSelectors` to handle nulls.
+
+## v2.44.0
+
+Fixed rules to not remove MV/PV from youtube titles if they are part of a word.
+
+## v2.42.0
+
+Fixed `Util.parseYtVideoDescription`.
+
+Added 『』 and ｢｣ to parsing of Japanese youtube titles.
+
+Added rule to remove hyphens preceding brackets in Japanese youtube titles.
+
+Added rules to remove MV/PV, and 東方/オリジナル from youtube titles.
+
+Added 【】 to parsing of Japanese youtube titles only if no other brackets match.
+
+
+## v2.41.0
+
+Added tilde `~` to the list of separators.
+
+## v2.38.0
+
+Updated metadata-filter to version 1.1.0.
+
+Added en dash `–` and em dash `—` to the list of separators.
+
+## v2.36.0
+
+Updated `Util.stringToSeconds` to be more robust. Most notably, input no longer has to be trimmed for the function to work.
+
+## v2.33.0
+
+Added a new filter to `Util.processYtVideoTitle` that removes CD/Vinyl track numbers from titles.
+
 ## v2.32.0
 
 Added a new util function `Util.isElementVisible` which checks if an element matching a given selector is visible.
