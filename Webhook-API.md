@@ -7,8 +7,10 @@ The requests look like this:
   "eventName": string,
   "time": number, // timestamp of when the request was sent in milliseconds, only available starting with v3.3.0
   "data": {
-    "song": Song,
-    "isLoved"?: boolean // only sent for "loved" event.
+    "song": Song, // the song currently playing or the first song in the scrobble request
+    "songs"?: Song[], // All scrobbles in scrobble request. Only sent for "scrobble" event starting with v3.3.0
+    "isLoved"?: boolean // only sent for `"loved"` event.
+    "currentlyPlaying"?: boolean // Whether the song is currently playing, or if it is being scrobbled from cache. Only sent for "scrobble" event starting with v3.3.0.
   }
 }
 ```
