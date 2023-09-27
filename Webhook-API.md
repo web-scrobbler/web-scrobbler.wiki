@@ -1,5 +1,6 @@
 As of version 3.2.0, Web Scrobbler offers a webhook connection.
 If a user adds a URL as a webhook, a request will be sent out on various events occurring within the extension.
+**IMPORTANT:** Remember to return a 200 status code response on all requests, else web scrobbler will interpret that there has been an error while scrobbling.
 
 The requests look like this:
 ```ts
