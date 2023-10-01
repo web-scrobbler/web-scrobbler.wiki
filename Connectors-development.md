@@ -8,7 +8,7 @@ You don't need knowledge of how Chrome extensions work, but it could help if you
 
 These can be implemented in as little as a couple of lines:
 
-```js
+```ts
 export {};
 
 Connector.playerSelector = '#player';
@@ -35,7 +35,7 @@ Here is a collection of basic tips that help to implement connectors.
 - Don't trim result in getter functions. It's done in the core.
 - Don't use `|| null` check in getter functions. It's already done in the core.
 
-```js
+```ts
 // Good
 Connector.getArtist = () => {
     return Util.getAttrFromSelectors('.artist', 'data');
@@ -48,7 +48,7 @@ Connector.getArtist = () => {
 };
 ```
 * Prefer selectors to getter functions.
-```js
+```ts
 // Good
 Connector.trackSelector = '.track';
 // or
@@ -69,7 +69,7 @@ Connector.getTrack = () => {
 
 - Combine selectors and `MetadataFilter` object to modify text.
 
-```js
+```ts
 // Good
 const filter = MetadataFilter.createFilter({
     track: cleanupTrack
@@ -78,7 +78,7 @@ const filter = MetadataFilter.createFilter({
 Connector.trackSelector = '.track';
 Connector.applyFilter(filter);
 
-function cleanupTrack(text) {
+function cleanupTrack(text: string) {
     // This code is called once if track title is changed
     return text.replace('a', 'b');
 }
@@ -95,7 +95,7 @@ Connector.getTrack = () => {
 - Use `Connector.artistTrackSelector` property or `Connector.getArtistTrack`
 function if artist and track info are placed into the single element.
 
-```js
+```ts
 // Good
 Connector.artistTrackSelector = '.artist-track';
 // or
@@ -120,7 +120,7 @@ Connector.getTrack = () => {
 ```
 
 - Use `Util.debugLog` function for debug messages in release version:
-```js
+```ts
 /*
  * Debug messages will be prefixed, and will be able to be filtered.
  * Feel free to use console.log for debugging, but don't include it
@@ -142,7 +142,7 @@ function initConnector() {
 ```
 
 - Use either `Connector.playButtonSelector` or `Connector.pauseButtonSelector`, but not both:
-```js
+```ts
 /*
  * These properties are used to detect the playing state,
  * so using both ones is redundant.
@@ -169,9 +169,9 @@ A metadata filter is an object that changes song metadata using filter function.
 Also, there are several filter objects available out-of-the-box, e.g. the one which removes unnecessary garbage from YouTube video titles. You can use these objects, as well as filter functions, in your own connectors.
 
 You can apply custom filter by using `Connector.applyFilter` function:
-```js
+```ts
 // A filter that converts song info to upper case
-const filter = MetadataFilter.createFilter({all: (text) => {
+const filter = MetadataFilter.createFilter({all: (text: string) => {
     return text.toUpperCase();
 }});
 
