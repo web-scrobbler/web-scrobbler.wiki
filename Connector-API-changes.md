@@ -6,6 +6,8 @@ Added `Connector.scrobbleInfoLocationSelector` which determines where the info b
 
 Added `Connector.scrobbleInfoStyle` which determines the styling that is applied to the info box wrapper.
 
+Added `Connector.getChannelId` which gives a unique channel ID the user can block from scrobbling.
+
 Moved to a new and stricter ESLint configuration.
 
 Added `Util.getInfoBoxText`, which is for internal use.
