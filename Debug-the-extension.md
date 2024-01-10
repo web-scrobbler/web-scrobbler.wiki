@@ -7,7 +7,7 @@ First, you should reproduce an issue you're experiencing. **It's important to re
 The basic actions to get proper logs:
 
 1. If you have been asked to provide content script logs, click "Enable debug logging" as follows:
-<img width="328" alt="Screenshot 2023-09-13 at 22 14 38" src="https://github.com/web-scrobbler/web-scrobbler/assets/69117606/ba261def-5e08-4099-8fc2-9a6dee5dcf20">
+<img width="500" alt="Screenshot 2023-01-10 at 21 56 28" src="https://github.com/web-scrobbler/web-scrobbler/assets/69117606/eb508b6a-ddff-4893-97ad-3dfd17d29fac">
 
 2. **Close the browser and launch it again.**
 3. If you have been asked to provide background script/service worker logs, open the background script/service worker console as described for your browser below. (This script will be called background script or service worker depending on which browser you use. They are the same thing.)
