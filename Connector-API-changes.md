@@ -1,3 +1,20 @@
+## Unknown future update
+
+Replacing `Connector.isScrobblingAllowed` with `Connector.scrobblingDisallowedReason`.
+- `Connector.isScrobblingAllowed` used to return true when scrobbling allowed, and false when not.
+- `Connector.scrobblingDisallowedReason` returns a string with reason for not allowing when disallowing, and null when allowing scrobble.
+- By default, always returns null (allowing the scrobble)
+
+## v3.5.0
+
+Added `Connector.getChannelID` which gives a unique channel ID the user can block from scrobbling.
+
+Added `Connector.getChannelLabel` which gives channel label for the channel ID.
+
+Added `Connector.channelLabelSelector` helper which points to an element which has the label as its innerText.
+
+Added `Connector.getChannelInfo` which gets both channelID and channelLabel. By default, this just uses getChannelLabel and getChannelID.
+
 ## v3.3.0
 
 Added info box that is injected to DOM showing what's scrobbling
@@ -5,8 +22,6 @@ Added info box that is injected to DOM showing what's scrobbling
 Added `Connector.scrobbleInfoLocationSelector` which determines where the info box is injected. If none is specified, info box is not injected.
 
 Added `Connector.scrobbleInfoStyle` which determines the styling that is applied to the info box wrapper.
-
-Added `Connector.getChannelId` which gives a unique channel ID the user can block from scrobbling.
 
 Moved to a new and stricter ESLint configuration.
 
