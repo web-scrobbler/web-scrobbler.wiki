@@ -13,7 +13,7 @@ Added `Connector.getChannelLabel` which gives channel label for the channel ID.
 
 Added `Connector.channelLabelSelector` helper which points to an element which has the label as its innerText.
 
-Added `Connector.getChannelInfo` which gets both channelID and channelLabel. By default, this just uses getChannelLabel and getChannelID.
+Added `Connector.getChannelInfo` which gets both channelId and channelLabel. By default, this just uses getChannelLabel and getChannelId.
 
 ## v3.3.0
 
