@@ -7,7 +7,7 @@ Replacing `Connector.isScrobblingAllowed` with `Connector.scrobblingDisallowedRe
 
 ## v3.5.0
 
-Added `Connector.getChannelID` which gives a unique channel ID the user can block from scrobbling.
+Added `Connector.getChannelId` which gives a unique channel ID the user can block from scrobbling.
 
 Added `Connector.getChannelLabel` which gives channel label for the channel ID.
 
