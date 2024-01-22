@@ -5,6 +5,12 @@ Replacing `Connector.isScrobblingAllowed` with `Connector.scrobblingDisallowedRe
 - `Connector.scrobblingDisallowedReason` returns a string with reason for not allowing when disallowing, and null when allowing scrobble.
 - By default, always returns null (allowing the scrobble)
 
+Add `Connector.isLoved` which says whether a song is liked/loved on the website the user is scrobbling from. Depending on settings, liking/unliking may also love/unlove in scrobbling service.
+
+Add `Connector.loveButtonSelector` helper for `Connector.isLoved` that points to an element that serves as a like/love button, indicating `Connector.isLoved` is `false`.
+
+Add `Connector.unloveButtonSelector` helper for `Connector.isLoved` that points to an element that serves as a unlike/unlove button, indicating `Connector.isLoved` is `true`.
+
 ## v3.5.0
 
 Added `Connector.getChannelId` which gives a unique channel ID the user can block from scrobbling.
