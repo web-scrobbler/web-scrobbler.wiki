@@ -1,4 +1,4 @@
-## Unknown future update
+## v3.6.0
 
 Replacing `Connector.isScrobblingAllowed` with `Connector.scrobblingDisallowedReason`.
 - `Connector.isScrobblingAllowed` used to return true when scrobbling allowed, and false when not.
