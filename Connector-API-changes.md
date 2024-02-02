@@ -1,3 +1,7 @@
+## Unknown future update
+
+Add `Util.fetchFromServiceWorker` function that allows connectors to fetch from service worker, bypassing things like CORS restrictions and adblockers.
+
 ## v3.6.0
 
 Replacing `Connector.isScrobblingAllowed` with `Connector.scrobblingDisallowedReason`.
