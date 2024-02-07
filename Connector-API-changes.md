@@ -1,6 +1,7 @@
 ## Unknown future update
 
-Add `Util.fetchFromServiceWorker` function that allows connectors to fetch from service worker, bypassing things like CORS restrictions and adblockers.
+`Connector.scrobbleInfoStyle` is now an object containing various different selectors and their styles.
+For convenience, it is now also a setter that only overrides conflicting styles, keeping default styles for anything else.
 
 ## v3.6.0
 
@@ -14,6 +15,8 @@ Add `Connector.isLoved` which says whether a song is liked/loved on the website 
 Add `Connector.loveButtonSelector` helper for `Connector.isLoved` that points to an element that serves as a like/love button, indicating `Connector.isLoved` is `false`.
 
 Add `Connector.unloveButtonSelector` helper for `Connector.isLoved` that points to an element that serves as a unlike/unlove button, indicating `Connector.isLoved` is `true`.
+
+Add `Util.fetchFromServiceWorker` function that allows connectors to fetch from service worker, bypassing things like CORS restrictions and adblockers.
 
 ## v3.5.0
 
