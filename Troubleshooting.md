@@ -10,7 +10,7 @@ First and foremost, there are a few common issues to check for. Start by startin
 <summary>I have green music note icon, but the song does not scrobble.</summary>
 <p>If you have the green music note icon on Spotify, but it never turns into checkmark, this is most commonly caused by the duration counter in spotify being set to show the remaining duration instead of the full duration. So, on a 3:00 track one minute in, left side will show 1:00 and right side shows -2:00, instead of left side showing 1:00 and right side showing 3:00. Web scrobbler currently only works if set to show full duration. You can toggle this by clicking the duration counter in spotify.</p>
 
-<p>Any other scrobble failure with green icons - just immediately get logs as described in each of the sections below and get in touch, there are no other common issues to speak of. Make sure to provide a link to the exact page you were trying to scrobble from when the error occured. If it is happening on multiple pages, just send a couple of examples.</p>
+<p>Any other scrobble failure with green icons - just immediately get logs as described <a href="https://github.com/web-scrobbler/web-scrobbler/wiki/Debug-the-extension" target="_blank">here</a> and get in touch, there are no other common issues to speak of. Make sure to provide a link to the exact page you were trying to scrobble from when the error occured. If it is happening on multiple pages, just send a couple of examples.</p>
 </details>
 
 <details>
