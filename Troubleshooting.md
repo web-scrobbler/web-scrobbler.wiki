@@ -55,7 +55,7 @@ First and foremost, there are a few common issues to check for. Start by startin
 
 <p>Restart your browser.</p>
 
-<p>If it still does not work, close your browser, open it, go directly to extensions, reconnect to your scrobbling service, and immediately grab the background script logs as described <a href="https://github.com/web-scrobbler/web-scrobbler/wiki/Debug-the-extension" target="_blank">here</a></p>
+<p>If it still does not work, close your browser, reopen it, and grab the background script logs as described <a href="https://github.com/web-scrobbler/web-scrobbler/wiki/Debug-the-extension" target="_blank">here</a> as you reconnect to your scrobbling service and try to play a song in full.</p>
 
 <p>Send this to us and include whether or not web scrobbler shows up in your applications menu at all or if it just doesn't show up.</p>
 </details>
