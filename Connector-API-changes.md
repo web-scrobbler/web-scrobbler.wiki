@@ -5,18 +5,18 @@ For convenience, it is now also a setter that only overrides conflicting styles,
 
 ## v3.6.0
 
-Replacing `Connector.isScrobblingAllowed` with `Connector.scrobblingDisallowedReason`.
+Replaced `Connector.isScrobblingAllowed` with `Connector.scrobblingDisallowedReason`.
 - `Connector.isScrobblingAllowed` used to return true when scrobbling allowed, and false when not.
 - `Connector.scrobblingDisallowedReason` returns a string with reason for not allowing when disallowing, and null when allowing scrobble.
 - By default, always returns null (allowing the scrobble)
 
-Add `Connector.isLoved` which says whether a song is liked/loved on the website the user is scrobbling from. Depending on settings, liking/unliking may also love/unlove in scrobbling service.
+Added `Connector.isLoved` which says whether a song is liked/loved on the website the user is scrobbling from. Depending on settings, liking/unliking may also love/unlove in scrobbling service.
 
-Add `Connector.loveButtonSelector` helper for `Connector.isLoved` that points to an element that serves as a like/love button, indicating `Connector.isLoved` is `false`.
+Added `Connector.loveButtonSelector` helper for `Connector.isLoved` that points to an element that serves as a like/love button, indicating `Connector.isLoved` is `false`.
 
-Add `Connector.unloveButtonSelector` helper for `Connector.isLoved` that points to an element that serves as a unlike/unlove button, indicating `Connector.isLoved` is `true`.
+Added `Connector.unloveButtonSelector` helper for `Connector.isLoved` that points to an element that serves as a unlike/unlove button, indicating `Connector.isLoved` is `true`.
 
-Add `Util.fetchFromServiceWorker` function that allows connectors to fetch from service worker, bypassing things like CORS restrictions and adblockers.
+Added `Util.fetchFromServiceWorker` function that allows connectors to fetch from service worker, bypassing things like CORS restrictions and adblockers.
 
 ## v3.5.0
 
