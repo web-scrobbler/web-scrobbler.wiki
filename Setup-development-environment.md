@@ -13,7 +13,7 @@ Then, install dependencies; they can be installed in a following way:
 > npm install
 ```
 
-If you are running a non-x64 system, you might get errors running npm install due to node-canvas not having a prebuilt binary and requiring some external dependencies. See the [compiling section in the node-canvas readme](https://github.com/Automattic/node-canvas/blob/master/Readme.md) for detailed instructions on installing dependencies according to your OS. Try rerunning npm install after installing dependencies.
+If you are running a non-x64 system, you might get a node-gyp error while running npm install due to node-canvas not having a prebuilt binary and requiring some external dependencies. See the [compiling section in the node-canvas readme](https://github.com/Automattic/node-canvas/blob/master/Readme.md) for detailed instructions on installing dependencies according to your OS. Try rerunning npm install after installing dependencies.
 
 The minimal Node.js version is specified in the `.nvmrc` file. We recommend using either [nvm][4] or [fnm][5] which will make it easier for you to manage multiple node versions and switching versions between projects.
 
