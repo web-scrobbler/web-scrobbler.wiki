@@ -1,5 +1,5 @@
 The extension allows to define custom URL patterns for connectors. For example,
-this feature can be useful for Bandcamp custom domains, that are not defined
+this feature can be useful for Bandcamp custom domains or self hosted applications that are not defined
 in the extension by default.
 
 ## How to configure custom URL patterns
@@ -21,5 +21,9 @@ For example, `http://example.com/` does match `http://example.com/`, but does
 not match `https://example.com/`. To make the pattern match both URLs, let's use
 `*` character: `*://example.com/`. Now the updated pattern match the second URL
 as well, as the first one.
+
+Also if the service is hosted on a domain with multiple other services you can use the `*` to match the path side of the domain.
+
+e.g. `https://some-domain.com/music-app/*`
 
 [1]: https://developer.chrome.com/extensions/match_patterns
