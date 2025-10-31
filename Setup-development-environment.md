@@ -70,9 +70,7 @@ npm run test
 npm run checkts
 ```
 
-Make sure these commands exit without errors before pushing the code. Otherwise, please fix all issues and run this command again.
-
-**Note** ESLint is able to fix almost all issues related to JavaScript code.
+Make sure these commands exit without errors before pushing the code. Otherwise, please fix all issues and run this command again. Note ESLint is able to fix almost all issues related to JavaScript code.
 
 **Note:** The `lint` command may change the source code so make sure to stage any fixed changes.
 
