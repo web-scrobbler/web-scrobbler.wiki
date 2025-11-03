@@ -12,4 +12,4 @@ You should not manually edit the non-default locale files in `./src/_locales/`. 
 
 Once translations are approved and merged on Crowdin, they will be periodically pulled into the repository.
 
-[crowdin]: https://crowdin.com/project/web-scrobbler-test
+[crowdin]: https://crowdin.com/project/web-scrobbler-extension
