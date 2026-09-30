@@ -7,7 +7,7 @@ Unsigned extensions are installed **as separate instances**. If you have Web Scr
 
 ## Download the extension
 
-Follow [these instructions](get-builds) to get extension builds.
+Follow [these instructions][get-build] to get extension builds.
 
 ## Install the extension
 
@@ -32,3 +32,5 @@ Once the extension is built and loaded the developer console can be opened by se
 <img width="319" height="220" alt="develop menu bar screenshot" src="https://github.com/user-attachments/assets/845bcc9d-d734-4594-9637-90900cb46ebf" />
 
 Whenever changes have been made to the code, be sure to navigate to the **Extensions** tab in the **Safari settings** and click <u>Reload</u> for the Web Scrobbler temporary extension and reload the browser web page that is being used for testing.
+
+[get-build]: https://github.com/web-scrobbler/web-scrobbler/wiki/How-to-get-builds
